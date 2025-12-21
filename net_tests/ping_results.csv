@@ -1,0 +1,31 @@
+timestamp,location,target,test_type,count,interval,payload_bytes,packet_loss_pct,min_ms,avg_ms,max_ms,stddev_ms
+20251221_153817,Living Room Near Outlet,1.1.1.1,baseline_cloudflare,100,1,56,0.0,106.801,341.251,2852.939,370.474
+20251221_153817,Living Room Near Outlet,8.8.8.8,baseline_google,100,1,56,0.0,48.205,111.102,218.813,32.025
+20251221_153817,Living Room Near Outlet,1.1.1.1,medium_payload,100,1,512,0.0,70.340,88.585,226.820,15.844
+20251221_153817,Living Room Near Outlet,1.1.1.1,large_payload,100,1,1400,0.0,69.809,87.928,110.498,6.780
+20251221_153817,Living Room Near Outlet,1.1.1.1,rapid_cloudflare,250,0.2,56,0.0,68.069,86.807,294.477,24.448
+20251221_153817,Living Room Near Outlet,8.8.8.8,rapid_google,250,0.2,56,0.0,38.011,57.011,167.631,19.989
+20251221_155054,Yousefs Room Near Outlet,1.1.1.1,baseline_cloudflare,100,1,56,0.0,69.576,82.029,148.235,10.571
+20251221_155054,Yousefs Room Near Outlet,8.8.8.8,baseline_google,100,1,56,2.0,39.256,54.144,204.608,18.159
+20251221_155054,Yousefs Room Near Outlet,1.1.1.1,medium_payload,100,1,512,0.0,72.552,88.087,152.596,9.645
+20251221_155054,Yousefs Room Near Outlet,1.1.1.1,large_payload,100,1,1400,0.0,74.154,100.388,287.834,29.455
+20251221_155054,Yousefs Room Near Outlet,1.1.1.1,rapid_cloudflare,250,0.2,56,0.0,68.718,91.914,258.085,22.598
+20251221_155054,Yousefs Room Near Outlet,8.8.8.8,rapid_google,250,0.2,56,1.2,38.637,57.117,146.088,15.440
+20251221_160256,Yousefs Room Near Window,1.1.1.1,baseline_cloudflare,100,1,56,0.0,68.711,85.396,179.543,15.547
+20251221_160256,Yousefs Room Near Window,8.8.8.8,baseline_google,100,1,56,2.0,39.178,49.637,77.812,6.983
+20251221_160256,Yousefs Room Near Window,1.1.1.1,medium_payload,100,1,512,2.0,62.895,79.896,114.888,11.679
+20251221_160256,Yousefs Room Near Window,1.1.1.1,large_payload,100,1,1400,0.0,58.275,73.333,94.931,7.267
+20251221_160256,Yousefs Room Near Window,1.1.1.1,rapid_cloudflare,250,0.2,56,0.0,54.302,62.781,95.325,5.763
+20251221_160256,Yousefs Room Near Window,8.8.8.8,rapid_google,250,0.2,56,0.4,36.841,44.490,61.809,4.545
+20251221_161418,Moms Room,1.1.1.1,baseline_cloudflare,100,1,56,2.0,57.845,76.750,233.134,32.101
+20251221_161418,Moms Room,8.8.8.8,baseline_google,100,1,56,0.0,37.372,46.225,76.201,5.672
+20251221_161418,Moms Room,1.1.1.1,medium_payload,100,1,512,0.0,61.737,72.603,93.719,6.161
+20251221_161418,Moms Room,1.1.1.1,large_payload,100,1,1400,0.0,61.414,75.466,399.592,33.024
+20251221_161418,Moms Room,1.1.1.1,rapid_cloudflare,250,0.2,56,0.0,53.966,171.556,1315.653,263.122
+20251221_161418,Moms Room,8.8.8.8,rapid_google,250,0.2,56,0.0,36.819,47.890,206.752,14.277
+20251221_163150,Yousefs Room Window (Retest),1.1.1.1,baseline_cloudflare,100,1,56,0.0,53.472,62.721,89.123,6.548
+20251221_163150,Yousefs Room Window (Retest),8.8.8.8,baseline_google,100,1,56,0.0,36.714,45.465,61.068,5.308
+20251221_163150,Yousefs Room Window (Retest),1.1.1.1,medium_payload,100,1,512,0.0,58.442,70.782,87.887,5.516
+20251221_163150,Yousefs Room Window (Retest),1.1.1.1,large_payload,100,1,1400,0.0,62.758,72.291,96.250,6.375
+20251221_163150,Yousefs Room Window (Retest),1.1.1.1,rapid_cloudflare,250,0.2,56,0.0,54.269,61.486,92.685,5.229
+20251221_163150,Yousefs Room Window (Retest),8.8.8.8,rapid_google,250,0.2,56,0.0,36.402,44.585,67.600,5.320

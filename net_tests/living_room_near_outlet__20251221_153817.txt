@@ -1,0 +1,1017 @@
+Comprehensive Network Stability Test Results
+=============================================
+Location: Living Room Near Outlet
+Date: 2025-12-21 15:38:17
+Hostname: Mac
+
+
+========================================
+Test: baseline_cloudflare
+Command: ping -c 100 1.1.1.1
+Started: 2025-12-21 15:38:17
+========================================
+PING 1.1.1.1 (1.1.1.1): 56 data bytes
+64 bytes from 1.1.1.1: icmp_seq=0 ttl=52 time=290.939 ms
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=52 time=269.567 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=52 time=163.315 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=52 time=417.666 ms
+64 bytes from 1.1.1.1: icmp_seq=4 ttl=52 time=468.718 ms
+64 bytes from 1.1.1.1: icmp_seq=5 ttl=52 time=455.006 ms
+64 bytes from 1.1.1.1: icmp_seq=6 ttl=52 time=430.002 ms
+64 bytes from 1.1.1.1: icmp_seq=7 ttl=52 time=279.133 ms
+64 bytes from 1.1.1.1: icmp_seq=8 ttl=52 time=188.290 ms
+64 bytes from 1.1.1.1: icmp_seq=9 ttl=52 time=417.839 ms
+64 bytes from 1.1.1.1: icmp_seq=10 ttl=52 time=322.471 ms
+64 bytes from 1.1.1.1: icmp_seq=11 ttl=52 time=159.752 ms
+64 bytes from 1.1.1.1: icmp_seq=12 ttl=52 time=139.935 ms
+64 bytes from 1.1.1.1: icmp_seq=13 ttl=52 time=147.638 ms
+64 bytes from 1.1.1.1: icmp_seq=14 ttl=52 time=145.975 ms
+64 bytes from 1.1.1.1: icmp_seq=15 ttl=52 time=161.120 ms
+64 bytes from 1.1.1.1: icmp_seq=16 ttl=52 time=130.649 ms
+64 bytes from 1.1.1.1: icmp_seq=17 ttl=52 time=165.688 ms
+64 bytes from 1.1.1.1: icmp_seq=18 ttl=52 time=106.801 ms
+64 bytes from 1.1.1.1: icmp_seq=19 ttl=52 time=130.222 ms
+64 bytes from 1.1.1.1: icmp_seq=20 ttl=52 time=139.392 ms
+64 bytes from 1.1.1.1: icmp_seq=21 ttl=52 time=349.985 ms
+64 bytes from 1.1.1.1: icmp_seq=22 ttl=52 time=147.162 ms
+64 bytes from 1.1.1.1: icmp_seq=23 ttl=52 time=321.224 ms
+64 bytes from 1.1.1.1: icmp_seq=24 ttl=52 time=259.864 ms
+64 bytes from 1.1.1.1: icmp_seq=25 ttl=52 time=280.682 ms
+64 bytes from 1.1.1.1: icmp_seq=26 ttl=52 time=237.267 ms
+64 bytes from 1.1.1.1: icmp_seq=27 ttl=52 time=285.601 ms
+64 bytes from 1.1.1.1: icmp_seq=28 ttl=52 time=265.433 ms
+64 bytes from 1.1.1.1: icmp_seq=29 ttl=52 time=205.638 ms
+64 bytes from 1.1.1.1: icmp_seq=30 ttl=52 time=320.803 ms
+64 bytes from 1.1.1.1: icmp_seq=31 ttl=52 time=431.843 ms
+64 bytes from 1.1.1.1: icmp_seq=32 ttl=52 time=293.994 ms
+64 bytes from 1.1.1.1: icmp_seq=33 ttl=52 time=181.121 ms
+64 bytes from 1.1.1.1: icmp_seq=34 ttl=52 time=206.275 ms
+64 bytes from 1.1.1.1: icmp_seq=35 ttl=52 time=488.437 ms
+64 bytes from 1.1.1.1: icmp_seq=36 ttl=52 time=273.367 ms
+64 bytes from 1.1.1.1: icmp_seq=37 ttl=52 time=428.886 ms
+64 bytes from 1.1.1.1: icmp_seq=38 ttl=52 time=364.976 ms
+64 bytes from 1.1.1.1: icmp_seq=39 ttl=52 time=437.313 ms
+64 bytes from 1.1.1.1: icmp_seq=40 ttl=52 time=337.534 ms
+64 bytes from 1.1.1.1: icmp_seq=41 ttl=52 time=340.216 ms
+64 bytes from 1.1.1.1: icmp_seq=42 ttl=52 time=485.278 ms
+64 bytes from 1.1.1.1: icmp_seq=43 ttl=52 time=246.978 ms
+64 bytes from 1.1.1.1: icmp_seq=44 ttl=52 time=368.158 ms
+64 bytes from 1.1.1.1: icmp_seq=45 ttl=52 time=503.693 ms
+64 bytes from 1.1.1.1: icmp_seq=46 ttl=52 time=898.920 ms
+64 bytes from 1.1.1.1: icmp_seq=47 ttl=52 time=423.609 ms
+64 bytes from 1.1.1.1: icmp_seq=48 ttl=52 time=313.890 ms
+64 bytes from 1.1.1.1: icmp_seq=49 ttl=52 time=319.986 ms
+64 bytes from 1.1.1.1: icmp_seq=50 ttl=52 time=596.553 ms
+64 bytes from 1.1.1.1: icmp_seq=51 ttl=52 time=554.763 ms
+64 bytes from 1.1.1.1: icmp_seq=52 ttl=52 time=321.628 ms
+64 bytes from 1.1.1.1: icmp_seq=53 ttl=52 time=300.882 ms
+64 bytes from 1.1.1.1: icmp_seq=54 ttl=52 time=367.408 ms
+64 bytes from 1.1.1.1: icmp_seq=55 ttl=52 time=314.469 ms
+64 bytes from 1.1.1.1: icmp_seq=56 ttl=52 time=222.253 ms
+64 bytes from 1.1.1.1: icmp_seq=57 ttl=52 time=714.215 ms
+64 bytes from 1.1.1.1: icmp_seq=58 ttl=52 time=853.215 ms
+64 bytes from 1.1.1.1: icmp_seq=59 ttl=52 time=418.779 ms
+64 bytes from 1.1.1.1: icmp_seq=60 ttl=52 time=715.207 ms
+Request timeout for icmp_seq 61
+64 bytes from 1.1.1.1: icmp_seq=61 ttl=52 time=1253.402 ms
+64 bytes from 1.1.1.1: icmp_seq=62 ttl=52 time=1132.982 ms
+64 bytes from 1.1.1.1: icmp_seq=63 ttl=52 time=698.440 ms
+64 bytes from 1.1.1.1: icmp_seq=64 ttl=52 time=306.047 ms
+64 bytes from 1.1.1.1: icmp_seq=65 ttl=52 time=213.071 ms
+Request timeout for icmp_seq 67
+64 bytes from 1.1.1.1: icmp_seq=66 ttl=52 time=2852.939 ms
+64 bytes from 1.1.1.1: icmp_seq=67 ttl=52 time=1908.973 ms
+64 bytes from 1.1.1.1: icmp_seq=68 ttl=52 time=917.007 ms
+64 bytes from 1.1.1.1: icmp_seq=69 ttl=52 time=117.268 ms
+64 bytes from 1.1.1.1: icmp_seq=70 ttl=52 time=146.647 ms
+64 bytes from 1.1.1.1: icmp_seq=71 ttl=52 time=142.568 ms
+64 bytes from 1.1.1.1: icmp_seq=72 ttl=52 time=115.158 ms
+64 bytes from 1.1.1.1: icmp_seq=73 ttl=52 time=151.592 ms
+64 bytes from 1.1.1.1: icmp_seq=74 ttl=52 time=135.487 ms
+64 bytes from 1.1.1.1: icmp_seq=75 ttl=52 time=154.856 ms
+64 bytes from 1.1.1.1: icmp_seq=76 ttl=52 time=165.951 ms
+64 bytes from 1.1.1.1: icmp_seq=77 ttl=52 time=148.275 ms
+64 bytes from 1.1.1.1: icmp_seq=78 ttl=52 time=123.951 ms
+64 bytes from 1.1.1.1: icmp_seq=79 ttl=52 time=129.444 ms
+64 bytes from 1.1.1.1: icmp_seq=80 ttl=52 time=147.022 ms
+64 bytes from 1.1.1.1: icmp_seq=81 ttl=52 time=133.384 ms
+64 bytes from 1.1.1.1: icmp_seq=82 ttl=52 time=116.518 ms
+64 bytes from 1.1.1.1: icmp_seq=83 ttl=52 time=132.967 ms
+64 bytes from 1.1.1.1: icmp_seq=84 ttl=52 time=140.488 ms
+64 bytes from 1.1.1.1: icmp_seq=85 ttl=52 time=138.268 ms
+64 bytes from 1.1.1.1: icmp_seq=86 ttl=52 time=136.271 ms
+64 bytes from 1.1.1.1: icmp_seq=87 ttl=52 time=156.618 ms
+64 bytes from 1.1.1.1: icmp_seq=88 ttl=52 time=169.862 ms
+64 bytes from 1.1.1.1: icmp_seq=89 ttl=52 time=159.419 ms
+64 bytes from 1.1.1.1: icmp_seq=90 ttl=52 time=148.681 ms
+64 bytes from 1.1.1.1: icmp_seq=91 ttl=52 time=168.373 ms
+64 bytes from 1.1.1.1: icmp_seq=92 ttl=52 time=119.820 ms
+64 bytes from 1.1.1.1: icmp_seq=93 ttl=52 time=128.715 ms
+64 bytes from 1.1.1.1: icmp_seq=94 ttl=52 time=154.083 ms
+64 bytes from 1.1.1.1: icmp_seq=95 ttl=52 time=126.862 ms
+64 bytes from 1.1.1.1: icmp_seq=96 ttl=52 time=145.612 ms
+64 bytes from 1.1.1.1: icmp_seq=97 ttl=52 time=111.675 ms
+64 bytes from 1.1.1.1: icmp_seq=98 ttl=52 time=107.540 ms
+64 bytes from 1.1.1.1: icmp_seq=99 ttl=52 time=141.229 ms
+
+--- 1.1.1.1 ping statistics ---
+100 packets transmitted, 100 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 106.801/341.251/2852.939/370.474 ms
+
+
+========================================
+Test: baseline_google
+Command: ping -c 100 8.8.8.8
+Started: 2025-12-21 15:39:56
+========================================
+PING 8.8.8.8 (8.8.8.8): 56 data bytes
+64 bytes from 8.8.8.8: icmp_seq=0 ttl=113 time=115.088 ms
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=113 time=88.805 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=113 time=101.297 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=113 time=111.906 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=113 time=87.246 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=113 time=104.032 ms
+64 bytes from 8.8.8.8: icmp_seq=6 ttl=113 time=104.982 ms
+64 bytes from 8.8.8.8: icmp_seq=7 ttl=113 time=98.577 ms
+64 bytes from 8.8.8.8: icmp_seq=8 ttl=113 time=93.413 ms
+64 bytes from 8.8.8.8: icmp_seq=9 ttl=113 time=100.576 ms
+64 bytes from 8.8.8.8: icmp_seq=10 ttl=113 time=116.160 ms
+64 bytes from 8.8.8.8: icmp_seq=11 ttl=113 time=75.416 ms
+64 bytes from 8.8.8.8: icmp_seq=12 ttl=113 time=96.060 ms
+64 bytes from 8.8.8.8: icmp_seq=13 ttl=113 time=96.930 ms
+64 bytes from 8.8.8.8: icmp_seq=14 ttl=113 time=103.866 ms
+64 bytes from 8.8.8.8: icmp_seq=15 ttl=113 time=109.896 ms
+64 bytes from 8.8.8.8: icmp_seq=16 ttl=113 time=122.142 ms
+64 bytes from 8.8.8.8: icmp_seq=17 ttl=113 time=96.243 ms
+64 bytes from 8.8.8.8: icmp_seq=18 ttl=113 time=93.892 ms
+64 bytes from 8.8.8.8: icmp_seq=19 ttl=113 time=110.885 ms
+64 bytes from 8.8.8.8: icmp_seq=20 ttl=113 time=130.932 ms
+64 bytes from 8.8.8.8: icmp_seq=21 ttl=113 time=85.872 ms
+64 bytes from 8.8.8.8: icmp_seq=22 ttl=113 time=97.389 ms
+64 bytes from 8.8.8.8: icmp_seq=23 ttl=113 time=104.368 ms
+64 bytes from 8.8.8.8: icmp_seq=24 ttl=113 time=178.266 ms
+64 bytes from 8.8.8.8: icmp_seq=25 ttl=113 time=129.977 ms
+64 bytes from 8.8.8.8: icmp_seq=26 ttl=113 time=106.240 ms
+64 bytes from 8.8.8.8: icmp_seq=27 ttl=113 time=110.903 ms
+64 bytes from 8.8.8.8: icmp_seq=28 ttl=113 time=101.980 ms
+64 bytes from 8.8.8.8: icmp_seq=29 ttl=113 time=52.116 ms
+64 bytes from 8.8.8.8: icmp_seq=30 ttl=113 time=49.072 ms
+64 bytes from 8.8.8.8: icmp_seq=31 ttl=113 time=202.484 ms
+64 bytes from 8.8.8.8: icmp_seq=32 ttl=113 time=98.162 ms
+64 bytes from 8.8.8.8: icmp_seq=33 ttl=113 time=114.112 ms
+64 bytes from 8.8.8.8: icmp_seq=34 ttl=113 time=102.788 ms
+64 bytes from 8.8.8.8: icmp_seq=35 ttl=113 time=103.836 ms
+64 bytes from 8.8.8.8: icmp_seq=36 ttl=113 time=115.760 ms
+64 bytes from 8.8.8.8: icmp_seq=37 ttl=113 time=105.500 ms
+64 bytes from 8.8.8.8: icmp_seq=38 ttl=113 time=110.967 ms
+64 bytes from 8.8.8.8: icmp_seq=39 ttl=113 time=110.940 ms
+64 bytes from 8.8.8.8: icmp_seq=40 ttl=113 time=111.044 ms
+64 bytes from 8.8.8.8: icmp_seq=41 ttl=113 time=91.132 ms
+64 bytes from 8.8.8.8: icmp_seq=42 ttl=113 time=136.337 ms
+64 bytes from 8.8.8.8: icmp_seq=43 ttl=113 time=108.537 ms
+64 bytes from 8.8.8.8: icmp_seq=44 ttl=113 time=114.358 ms
+64 bytes from 8.8.8.8: icmp_seq=45 ttl=113 time=94.604 ms
+64 bytes from 8.8.8.8: icmp_seq=46 ttl=113 time=98.180 ms
+64 bytes from 8.8.8.8: icmp_seq=47 ttl=113 time=102.795 ms
+64 bytes from 8.8.8.8: icmp_seq=48 ttl=113 time=70.790 ms
+64 bytes from 8.8.8.8: icmp_seq=49 ttl=113 time=218.813 ms
+64 bytes from 8.8.8.8: icmp_seq=50 ttl=113 time=84.406 ms
+64 bytes from 8.8.8.8: icmp_seq=51 ttl=113 time=102.041 ms
+64 bytes from 8.8.8.8: icmp_seq=52 ttl=113 time=116.114 ms
+64 bytes from 8.8.8.8: icmp_seq=53 ttl=113 time=132.811 ms
+64 bytes from 8.8.8.8: icmp_seq=54 ttl=113 time=98.630 ms
+64 bytes from 8.8.8.8: icmp_seq=55 ttl=113 time=85.503 ms
+64 bytes from 8.8.8.8: icmp_seq=56 ttl=113 time=107.021 ms
+64 bytes from 8.8.8.8: icmp_seq=57 ttl=113 time=85.480 ms
+64 bytes from 8.8.8.8: icmp_seq=58 ttl=113 time=88.519 ms
+64 bytes from 8.8.8.8: icmp_seq=59 ttl=113 time=164.860 ms
+64 bytes from 8.8.8.8: icmp_seq=60 ttl=113 time=90.284 ms
+64 bytes from 8.8.8.8: icmp_seq=61 ttl=113 time=100.876 ms
+64 bytes from 8.8.8.8: icmp_seq=62 ttl=113 time=79.657 ms
+64 bytes from 8.8.8.8: icmp_seq=63 ttl=113 time=97.683 ms
+64 bytes from 8.8.8.8: icmp_seq=64 ttl=113 time=48.929 ms
+64 bytes from 8.8.8.8: icmp_seq=65 ttl=113 time=83.289 ms
+64 bytes from 8.8.8.8: icmp_seq=66 ttl=113 time=106.771 ms
+64 bytes from 8.8.8.8: icmp_seq=67 ttl=113 time=116.960 ms
+64 bytes from 8.8.8.8: icmp_seq=68 ttl=113 time=111.399 ms
+64 bytes from 8.8.8.8: icmp_seq=69 ttl=113 time=133.969 ms
+64 bytes from 8.8.8.8: icmp_seq=70 ttl=113 time=162.763 ms
+64 bytes from 8.8.8.8: icmp_seq=71 ttl=113 time=188.114 ms
+64 bytes from 8.8.8.8: icmp_seq=72 ttl=113 time=159.870 ms
+64 bytes from 8.8.8.8: icmp_seq=73 ttl=113 time=99.979 ms
+64 bytes from 8.8.8.8: icmp_seq=74 ttl=113 time=104.962 ms
+64 bytes from 8.8.8.8: icmp_seq=75 ttl=113 time=91.868 ms
+64 bytes from 8.8.8.8: icmp_seq=76 ttl=113 time=92.131 ms
+64 bytes from 8.8.8.8: icmp_seq=77 ttl=113 time=147.230 ms
+64 bytes from 8.8.8.8: icmp_seq=78 ttl=113 time=112.996 ms
+64 bytes from 8.8.8.8: icmp_seq=79 ttl=113 time=102.343 ms
+64 bytes from 8.8.8.8: icmp_seq=80 ttl=113 time=149.952 ms
+64 bytes from 8.8.8.8: icmp_seq=81 ttl=113 time=88.044 ms
+64 bytes from 8.8.8.8: icmp_seq=82 ttl=113 time=168.474 ms
+64 bytes from 8.8.8.8: icmp_seq=83 ttl=113 time=131.805 ms
+64 bytes from 8.8.8.8: icmp_seq=84 ttl=113 time=94.533 ms
+64 bytes from 8.8.8.8: icmp_seq=85 ttl=113 time=77.619 ms
+64 bytes from 8.8.8.8: icmp_seq=86 ttl=113 time=174.508 ms
+64 bytes from 8.8.8.8: icmp_seq=87 ttl=113 time=108.048 ms
+64 bytes from 8.8.8.8: icmp_seq=88 ttl=113 time=153.429 ms
+64 bytes from 8.8.8.8: icmp_seq=89 ttl=113 time=90.749 ms
+64 bytes from 8.8.8.8: icmp_seq=90 ttl=113 time=140.250 ms
+64 bytes from 8.8.8.8: icmp_seq=91 ttl=113 time=99.935 ms
+64 bytes from 8.8.8.8: icmp_seq=92 ttl=113 time=138.372 ms
+64 bytes from 8.8.8.8: icmp_seq=93 ttl=113 time=121.787 ms
+64 bytes from 8.8.8.8: icmp_seq=94 ttl=113 time=187.871 ms
+64 bytes from 8.8.8.8: icmp_seq=95 ttl=113 time=173.455 ms
+64 bytes from 8.8.8.8: icmp_seq=96 ttl=113 time=68.649 ms
+64 bytes from 8.8.8.8: icmp_seq=97 ttl=113 time=60.620 ms
+64 bytes from 8.8.8.8: icmp_seq=98 ttl=113 time=150.783 ms
+64 bytes from 8.8.8.8: icmp_seq=99 ttl=113 time=48.205 ms
+
+--- 8.8.8.8 ping statistics ---
+100 packets transmitted, 100 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 48.205/111.102/218.813/32.025 ms
+
+
+========================================
+Test: medium_payload
+Command: ping -c 100 -s 512 1.1.1.1
+Started: 2025-12-21 15:41:36
+========================================
+PING 1.1.1.1 (1.1.1.1): 512 data bytes
+520 bytes from 1.1.1.1: icmp_seq=0 ttl=52 time=105.523 ms
+520 bytes from 1.1.1.1: icmp_seq=1 ttl=52 time=89.234 ms
+520 bytes from 1.1.1.1: icmp_seq=2 ttl=52 time=88.097 ms
+520 bytes from 1.1.1.1: icmp_seq=3 ttl=52 time=82.263 ms
+520 bytes from 1.1.1.1: icmp_seq=4 ttl=52 time=87.662 ms
+520 bytes from 1.1.1.1: icmp_seq=5 ttl=52 time=87.629 ms
+520 bytes from 1.1.1.1: icmp_seq=6 ttl=52 time=90.417 ms
+520 bytes from 1.1.1.1: icmp_seq=7 ttl=52 time=84.691 ms
+520 bytes from 1.1.1.1: icmp_seq=8 ttl=52 time=81.225 ms
+520 bytes from 1.1.1.1: icmp_seq=9 ttl=52 time=89.050 ms
+520 bytes from 1.1.1.1: icmp_seq=10 ttl=52 time=79.874 ms
+520 bytes from 1.1.1.1: icmp_seq=11 ttl=52 time=84.560 ms
+520 bytes from 1.1.1.1: icmp_seq=12 ttl=52 time=87.153 ms
+520 bytes from 1.1.1.1: icmp_seq=13 ttl=52 time=86.964 ms
+520 bytes from 1.1.1.1: icmp_seq=14 ttl=52 time=92.239 ms
+520 bytes from 1.1.1.1: icmp_seq=15 ttl=52 time=70.340 ms
+520 bytes from 1.1.1.1: icmp_seq=16 ttl=52 time=77.728 ms
+520 bytes from 1.1.1.1: icmp_seq=17 ttl=52 time=86.518 ms
+520 bytes from 1.1.1.1: icmp_seq=18 ttl=52 time=226.820 ms
+520 bytes from 1.1.1.1: icmp_seq=19 ttl=52 time=110.247 ms
+520 bytes from 1.1.1.1: icmp_seq=20 ttl=52 time=91.650 ms
+520 bytes from 1.1.1.1: icmp_seq=21 ttl=52 time=94.408 ms
+520 bytes from 1.1.1.1: icmp_seq=22 ttl=52 time=83.177 ms
+520 bytes from 1.1.1.1: icmp_seq=23 ttl=52 time=76.664 ms
+520 bytes from 1.1.1.1: icmp_seq=24 ttl=52 time=91.711 ms
+520 bytes from 1.1.1.1: icmp_seq=25 ttl=52 time=82.478 ms
+520 bytes from 1.1.1.1: icmp_seq=26 ttl=52 time=80.330 ms
+520 bytes from 1.1.1.1: icmp_seq=27 ttl=52 time=89.851 ms
+520 bytes from 1.1.1.1: icmp_seq=28 ttl=52 time=80.565 ms
+520 bytes from 1.1.1.1: icmp_seq=29 ttl=52 time=78.696 ms
+520 bytes from 1.1.1.1: icmp_seq=30 ttl=52 time=85.397 ms
+520 bytes from 1.1.1.1: icmp_seq=31 ttl=52 time=90.014 ms
+520 bytes from 1.1.1.1: icmp_seq=32 ttl=52 time=87.679 ms
+520 bytes from 1.1.1.1: icmp_seq=33 ttl=52 time=81.511 ms
+520 bytes from 1.1.1.1: icmp_seq=34 ttl=52 time=85.941 ms
+520 bytes from 1.1.1.1: icmp_seq=35 ttl=52 time=88.560 ms
+520 bytes from 1.1.1.1: icmp_seq=36 ttl=52 time=115.518 ms
+520 bytes from 1.1.1.1: icmp_seq=37 ttl=52 time=84.827 ms
+520 bytes from 1.1.1.1: icmp_seq=38 ttl=52 time=90.424 ms
+520 bytes from 1.1.1.1: icmp_seq=39 ttl=52 time=78.123 ms
+520 bytes from 1.1.1.1: icmp_seq=40 ttl=52 time=89.277 ms
+520 bytes from 1.1.1.1: icmp_seq=41 ttl=52 time=90.551 ms
+520 bytes from 1.1.1.1: icmp_seq=42 ttl=52 time=85.973 ms
+520 bytes from 1.1.1.1: icmp_seq=43 ttl=52 time=78.367 ms
+520 bytes from 1.1.1.1: icmp_seq=44 ttl=52 time=94.288 ms
+520 bytes from 1.1.1.1: icmp_seq=45 ttl=52 time=84.333 ms
+520 bytes from 1.1.1.1: icmp_seq=46 ttl=52 time=87.980 ms
+520 bytes from 1.1.1.1: icmp_seq=47 ttl=52 time=81.503 ms
+520 bytes from 1.1.1.1: icmp_seq=48 ttl=52 time=80.509 ms
+520 bytes from 1.1.1.1: icmp_seq=49 ttl=52 time=83.140 ms
+520 bytes from 1.1.1.1: icmp_seq=50 ttl=52 time=79.063 ms
+520 bytes from 1.1.1.1: icmp_seq=51 ttl=52 time=89.445 ms
+520 bytes from 1.1.1.1: icmp_seq=52 ttl=52 time=89.337 ms
+520 bytes from 1.1.1.1: icmp_seq=53 ttl=52 time=107.431 ms
+520 bytes from 1.1.1.1: icmp_seq=54 ttl=52 time=94.852 ms
+520 bytes from 1.1.1.1: icmp_seq=55 ttl=52 time=90.485 ms
+520 bytes from 1.1.1.1: icmp_seq=56 ttl=52 time=87.417 ms
+520 bytes from 1.1.1.1: icmp_seq=57 ttl=52 time=81.434 ms
+520 bytes from 1.1.1.1: icmp_seq=58 ttl=52 time=79.377 ms
+520 bytes from 1.1.1.1: icmp_seq=59 ttl=52 time=87.572 ms
+520 bytes from 1.1.1.1: icmp_seq=60 ttl=52 time=92.043 ms
+520 bytes from 1.1.1.1: icmp_seq=61 ttl=52 time=97.119 ms
+520 bytes from 1.1.1.1: icmp_seq=62 ttl=52 time=86.268 ms
+520 bytes from 1.1.1.1: icmp_seq=63 ttl=52 time=87.821 ms
+520 bytes from 1.1.1.1: icmp_seq=64 ttl=52 time=86.030 ms
+520 bytes from 1.1.1.1: icmp_seq=65 ttl=52 time=82.520 ms
+520 bytes from 1.1.1.1: icmp_seq=66 ttl=52 time=83.410 ms
+520 bytes from 1.1.1.1: icmp_seq=67 ttl=52 time=76.784 ms
+520 bytes from 1.1.1.1: icmp_seq=68 ttl=52 time=83.078 ms
+520 bytes from 1.1.1.1: icmp_seq=69 ttl=52 time=74.223 ms
+520 bytes from 1.1.1.1: icmp_seq=70 ttl=52 time=89.584 ms
+520 bytes from 1.1.1.1: icmp_seq=71 ttl=52 time=78.047 ms
+520 bytes from 1.1.1.1: icmp_seq=72 ttl=52 time=84.590 ms
+520 bytes from 1.1.1.1: icmp_seq=73 ttl=52 time=111.495 ms
+520 bytes from 1.1.1.1: icmp_seq=74 ttl=52 time=85.899 ms
+520 bytes from 1.1.1.1: icmp_seq=75 ttl=52 time=84.960 ms
+520 bytes from 1.1.1.1: icmp_seq=76 ttl=52 time=79.316 ms
+520 bytes from 1.1.1.1: icmp_seq=77 ttl=52 time=82.376 ms
+520 bytes from 1.1.1.1: icmp_seq=78 ttl=52 time=91.345 ms
+520 bytes from 1.1.1.1: icmp_seq=79 ttl=52 time=80.669 ms
+520 bytes from 1.1.1.1: icmp_seq=80 ttl=52 time=86.083 ms
+520 bytes from 1.1.1.1: icmp_seq=81 ttl=52 time=83.009 ms
+520 bytes from 1.1.1.1: icmp_seq=82 ttl=52 time=81.513 ms
+520 bytes from 1.1.1.1: icmp_seq=83 ttl=52 time=92.249 ms
+520 bytes from 1.1.1.1: icmp_seq=84 ttl=52 time=88.027 ms
+520 bytes from 1.1.1.1: icmp_seq=85 ttl=52 time=91.976 ms
+520 bytes from 1.1.1.1: icmp_seq=86 ttl=52 time=99.314 ms
+520 bytes from 1.1.1.1: icmp_seq=87 ttl=52 time=93.908 ms
+520 bytes from 1.1.1.1: icmp_seq=88 ttl=52 time=82.300 ms
+520 bytes from 1.1.1.1: icmp_seq=89 ttl=52 time=83.713 ms
+520 bytes from 1.1.1.1: icmp_seq=90 ttl=52 time=90.798 ms
+520 bytes from 1.1.1.1: icmp_seq=91 ttl=52 time=79.748 ms
+520 bytes from 1.1.1.1: icmp_seq=92 ttl=52 time=83.342 ms
+520 bytes from 1.1.1.1: icmp_seq=93 ttl=52 time=99.379 ms
+520 bytes from 1.1.1.1: icmp_seq=94 ttl=52 time=87.526 ms
+520 bytes from 1.1.1.1: icmp_seq=95 ttl=52 time=95.870 ms
+520 bytes from 1.1.1.1: icmp_seq=96 ttl=52 time=89.552 ms
+520 bytes from 1.1.1.1: icmp_seq=97 ttl=52 time=80.267 ms
+520 bytes from 1.1.1.1: icmp_seq=98 ttl=52 time=99.252 ms
+520 bytes from 1.1.1.1: icmp_seq=99 ttl=52 time=85.005 ms
+
+--- 1.1.1.1 ping statistics ---
+100 packets transmitted, 100 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 70.340/88.585/226.820/15.844 ms
+
+
+========================================
+Test: large_payload
+Command: ping -c 100 -s 1400 1.1.1.1
+Started: 2025-12-21 15:43:15
+========================================
+PING 1.1.1.1 (1.1.1.1): 1400 data bytes
+1408 bytes from 1.1.1.1: icmp_seq=0 ttl=52 time=89.605 ms
+1408 bytes from 1.1.1.1: icmp_seq=1 ttl=52 time=83.290 ms
+1408 bytes from 1.1.1.1: icmp_seq=2 ttl=52 time=80.505 ms
+1408 bytes from 1.1.1.1: icmp_seq=3 ttl=52 time=95.637 ms
+1408 bytes from 1.1.1.1: icmp_seq=4 ttl=52 time=93.234 ms
+1408 bytes from 1.1.1.1: icmp_seq=5 ttl=52 time=81.106 ms
+1408 bytes from 1.1.1.1: icmp_seq=6 ttl=52 time=92.098 ms
+1408 bytes from 1.1.1.1: icmp_seq=7 ttl=52 time=85.317 ms
+1408 bytes from 1.1.1.1: icmp_seq=8 ttl=52 time=88.083 ms
+1408 bytes from 1.1.1.1: icmp_seq=9 ttl=52 time=85.199 ms
+1408 bytes from 1.1.1.1: icmp_seq=10 ttl=52 time=94.916 ms
+1408 bytes from 1.1.1.1: icmp_seq=11 ttl=52 time=95.911 ms
+1408 bytes from 1.1.1.1: icmp_seq=12 ttl=52 time=90.789 ms
+1408 bytes from 1.1.1.1: icmp_seq=13 ttl=52 time=91.224 ms
+1408 bytes from 1.1.1.1: icmp_seq=14 ttl=52 time=82.554 ms
+1408 bytes from 1.1.1.1: icmp_seq=15 ttl=52 time=92.117 ms
+1408 bytes from 1.1.1.1: icmp_seq=16 ttl=52 time=86.503 ms
+1408 bytes from 1.1.1.1: icmp_seq=17 ttl=52 time=91.608 ms
+1408 bytes from 1.1.1.1: icmp_seq=18 ttl=52 time=83.424 ms
+1408 bytes from 1.1.1.1: icmp_seq=19 ttl=52 time=81.040 ms
+1408 bytes from 1.1.1.1: icmp_seq=20 ttl=52 time=110.498 ms
+1408 bytes from 1.1.1.1: icmp_seq=21 ttl=52 time=82.449 ms
+1408 bytes from 1.1.1.1: icmp_seq=22 ttl=52 time=82.301 ms
+1408 bytes from 1.1.1.1: icmp_seq=23 ttl=52 time=84.964 ms
+1408 bytes from 1.1.1.1: icmp_seq=24 ttl=52 time=79.287 ms
+1408 bytes from 1.1.1.1: icmp_seq=25 ttl=52 time=69.809 ms
+1408 bytes from 1.1.1.1: icmp_seq=26 ttl=52 time=88.840 ms
+1408 bytes from 1.1.1.1: icmp_seq=27 ttl=52 time=78.922 ms
+1408 bytes from 1.1.1.1: icmp_seq=28 ttl=52 time=104.456 ms
+1408 bytes from 1.1.1.1: icmp_seq=29 ttl=52 time=86.067 ms
+1408 bytes from 1.1.1.1: icmp_seq=30 ttl=52 time=87.686 ms
+1408 bytes from 1.1.1.1: icmp_seq=31 ttl=52 time=91.119 ms
+1408 bytes from 1.1.1.1: icmp_seq=32 ttl=52 time=85.408 ms
+1408 bytes from 1.1.1.1: icmp_seq=33 ttl=52 time=77.705 ms
+1408 bytes from 1.1.1.1: icmp_seq=34 ttl=52 time=83.754 ms
+1408 bytes from 1.1.1.1: icmp_seq=35 ttl=52 time=92.448 ms
+1408 bytes from 1.1.1.1: icmp_seq=36 ttl=52 time=87.188 ms
+1408 bytes from 1.1.1.1: icmp_seq=37 ttl=52 time=84.738 ms
+1408 bytes from 1.1.1.1: icmp_seq=38 ttl=52 time=88.557 ms
+1408 bytes from 1.1.1.1: icmp_seq=39 ttl=52 time=86.296 ms
+1408 bytes from 1.1.1.1: icmp_seq=40 ttl=52 time=81.392 ms
+1408 bytes from 1.1.1.1: icmp_seq=41 ttl=52 time=87.901 ms
+1408 bytes from 1.1.1.1: icmp_seq=42 ttl=52 time=87.116 ms
+1408 bytes from 1.1.1.1: icmp_seq=43 ttl=52 time=84.877 ms
+1408 bytes from 1.1.1.1: icmp_seq=44 ttl=52 time=95.656 ms
+1408 bytes from 1.1.1.1: icmp_seq=45 ttl=52 time=84.791 ms
+1408 bytes from 1.1.1.1: icmp_seq=46 ttl=52 time=90.755 ms
+1408 bytes from 1.1.1.1: icmp_seq=47 ttl=52 time=101.984 ms
+1408 bytes from 1.1.1.1: icmp_seq=48 ttl=52 time=85.976 ms
+1408 bytes from 1.1.1.1: icmp_seq=49 ttl=52 time=80.718 ms
+1408 bytes from 1.1.1.1: icmp_seq=50 ttl=52 time=83.706 ms
+1408 bytes from 1.1.1.1: icmp_seq=51 ttl=52 time=99.222 ms
+1408 bytes from 1.1.1.1: icmp_seq=52 ttl=52 time=81.738 ms
+1408 bytes from 1.1.1.1: icmp_seq=53 ttl=52 time=88.339 ms
+1408 bytes from 1.1.1.1: icmp_seq=54 ttl=52 time=87.413 ms
+1408 bytes from 1.1.1.1: icmp_seq=55 ttl=52 time=97.346 ms
+1408 bytes from 1.1.1.1: icmp_seq=56 ttl=52 time=82.009 ms
+1408 bytes from 1.1.1.1: icmp_seq=57 ttl=52 time=80.737 ms
+1408 bytes from 1.1.1.1: icmp_seq=58 ttl=52 time=79.258 ms
+1408 bytes from 1.1.1.1: icmp_seq=59 ttl=52 time=104.105 ms
+1408 bytes from 1.1.1.1: icmp_seq=60 ttl=52 time=86.407 ms
+1408 bytes from 1.1.1.1: icmp_seq=61 ttl=52 time=82.729 ms
+1408 bytes from 1.1.1.1: icmp_seq=62 ttl=52 time=78.815 ms
+1408 bytes from 1.1.1.1: icmp_seq=63 ttl=52 time=94.299 ms
+1408 bytes from 1.1.1.1: icmp_seq=64 ttl=52 time=91.872 ms
+1408 bytes from 1.1.1.1: icmp_seq=65 ttl=52 time=91.330 ms
+1408 bytes from 1.1.1.1: icmp_seq=66 ttl=52 time=90.518 ms
+1408 bytes from 1.1.1.1: icmp_seq=67 ttl=52 time=97.346 ms
+1408 bytes from 1.1.1.1: icmp_seq=68 ttl=52 time=83.246 ms
+1408 bytes from 1.1.1.1: icmp_seq=69 ttl=52 time=77.060 ms
+1408 bytes from 1.1.1.1: icmp_seq=70 ttl=52 time=82.696 ms
+1408 bytes from 1.1.1.1: icmp_seq=71 ttl=52 time=87.170 ms
+1408 bytes from 1.1.1.1: icmp_seq=72 ttl=52 time=102.974 ms
+1408 bytes from 1.1.1.1: icmp_seq=73 ttl=52 time=78.982 ms
+1408 bytes from 1.1.1.1: icmp_seq=74 ttl=52 time=78.395 ms
+1408 bytes from 1.1.1.1: icmp_seq=75 ttl=52 time=92.170 ms
+1408 bytes from 1.1.1.1: icmp_seq=76 ttl=52 time=89.137 ms
+1408 bytes from 1.1.1.1: icmp_seq=77 ttl=52 time=85.206 ms
+1408 bytes from 1.1.1.1: icmp_seq=78 ttl=52 time=89.905 ms
+1408 bytes from 1.1.1.1: icmp_seq=79 ttl=52 time=90.835 ms
+1408 bytes from 1.1.1.1: icmp_seq=80 ttl=52 time=91.357 ms
+1408 bytes from 1.1.1.1: icmp_seq=81 ttl=52 time=90.862 ms
+1408 bytes from 1.1.1.1: icmp_seq=82 ttl=52 time=77.938 ms
+1408 bytes from 1.1.1.1: icmp_seq=83 ttl=52 time=98.532 ms
+1408 bytes from 1.1.1.1: icmp_seq=84 ttl=52 time=90.352 ms
+1408 bytes from 1.1.1.1: icmp_seq=85 ttl=52 time=100.137 ms
+1408 bytes from 1.1.1.1: icmp_seq=86 ttl=52 time=85.551 ms
+1408 bytes from 1.1.1.1: icmp_seq=87 ttl=52 time=83.337 ms
+1408 bytes from 1.1.1.1: icmp_seq=88 ttl=52 time=86.720 ms
+1408 bytes from 1.1.1.1: icmp_seq=89 ttl=52 time=89.654 ms
+1408 bytes from 1.1.1.1: icmp_seq=90 ttl=52 time=84.136 ms
+1408 bytes from 1.1.1.1: icmp_seq=91 ttl=52 time=82.148 ms
+1408 bytes from 1.1.1.1: icmp_seq=92 ttl=52 time=94.657 ms
+1408 bytes from 1.1.1.1: icmp_seq=93 ttl=52 time=92.391 ms
+1408 bytes from 1.1.1.1: icmp_seq=94 ttl=52 time=85.976 ms
+1408 bytes from 1.1.1.1: icmp_seq=95 ttl=52 time=89.364 ms
+1408 bytes from 1.1.1.1: icmp_seq=96 ttl=52 time=83.822 ms
+1408 bytes from 1.1.1.1: icmp_seq=97 ttl=52 time=95.668 ms
+1408 bytes from 1.1.1.1: icmp_seq=98 ttl=52 time=88.061 ms
+1408 bytes from 1.1.1.1: icmp_seq=99 ttl=52 time=89.321 ms
+
+--- 1.1.1.1 ping statistics ---
+100 packets transmitted, 100 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 69.809/87.928/110.498/6.780 ms
+
+
+========================================
+Test: rapid_cloudflare
+Command: ping -c 250 -i 0.2 1.1.1.1
+Started: 2025-12-21 15:44:55
+========================================
+PING 1.1.1.1 (1.1.1.1): 56 data bytes
+64 bytes from 1.1.1.1: icmp_seq=0 ttl=52 time=75.362 ms
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=52 time=78.034 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=52 time=69.602 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=52 time=94.173 ms
+64 bytes from 1.1.1.1: icmp_seq=4 ttl=52 time=85.768 ms
+64 bytes from 1.1.1.1: icmp_seq=5 ttl=52 time=69.976 ms
+64 bytes from 1.1.1.1: icmp_seq=6 ttl=52 time=87.941 ms
+64 bytes from 1.1.1.1: icmp_seq=7 ttl=52 time=75.842 ms
+64 bytes from 1.1.1.1: icmp_seq=8 ttl=52 time=75.867 ms
+64 bytes from 1.1.1.1: icmp_seq=9 ttl=52 time=72.223 ms
+64 bytes from 1.1.1.1: icmp_seq=10 ttl=52 time=80.096 ms
+64 bytes from 1.1.1.1: icmp_seq=11 ttl=52 time=82.777 ms
+64 bytes from 1.1.1.1: icmp_seq=12 ttl=52 time=76.827 ms
+64 bytes from 1.1.1.1: icmp_seq=13 ttl=52 time=72.003 ms
+64 bytes from 1.1.1.1: icmp_seq=14 ttl=52 time=79.935 ms
+64 bytes from 1.1.1.1: icmp_seq=15 ttl=52 time=70.606 ms
+64 bytes from 1.1.1.1: icmp_seq=16 ttl=52 time=76.722 ms
+64 bytes from 1.1.1.1: icmp_seq=17 ttl=52 time=81.510 ms
+64 bytes from 1.1.1.1: icmp_seq=18 ttl=52 time=74.035 ms
+64 bytes from 1.1.1.1: icmp_seq=19 ttl=52 time=74.102 ms
+64 bytes from 1.1.1.1: icmp_seq=20 ttl=52 time=92.390 ms
+64 bytes from 1.1.1.1: icmp_seq=21 ttl=52 time=83.132 ms
+64 bytes from 1.1.1.1: icmp_seq=22 ttl=52 time=72.768 ms
+64 bytes from 1.1.1.1: icmp_seq=23 ttl=52 time=78.253 ms
+64 bytes from 1.1.1.1: icmp_seq=24 ttl=52 time=81.701 ms
+64 bytes from 1.1.1.1: icmp_seq=25 ttl=52 time=73.369 ms
+64 bytes from 1.1.1.1: icmp_seq=26 ttl=52 time=80.272 ms
+64 bytes from 1.1.1.1: icmp_seq=27 ttl=52 time=75.492 ms
+64 bytes from 1.1.1.1: icmp_seq=28 ttl=52 time=78.930 ms
+64 bytes from 1.1.1.1: icmp_seq=29 ttl=52 time=73.897 ms
+64 bytes from 1.1.1.1: icmp_seq=30 ttl=52 time=79.229 ms
+64 bytes from 1.1.1.1: icmp_seq=31 ttl=52 time=74.399 ms
+64 bytes from 1.1.1.1: icmp_seq=32 ttl=52 time=68.206 ms
+64 bytes from 1.1.1.1: icmp_seq=33 ttl=52 time=72.172 ms
+64 bytes from 1.1.1.1: icmp_seq=34 ttl=52 time=73.569 ms
+64 bytes from 1.1.1.1: icmp_seq=35 ttl=52 time=77.101 ms
+64 bytes from 1.1.1.1: icmp_seq=36 ttl=52 time=79.353 ms
+64 bytes from 1.1.1.1: icmp_seq=37 ttl=52 time=88.635 ms
+64 bytes from 1.1.1.1: icmp_seq=38 ttl=52 time=77.168 ms
+64 bytes from 1.1.1.1: icmp_seq=39 ttl=52 time=75.658 ms
+64 bytes from 1.1.1.1: icmp_seq=40 ttl=52 time=78.667 ms
+64 bytes from 1.1.1.1: icmp_seq=41 ttl=52 time=77.404 ms
+64 bytes from 1.1.1.1: icmp_seq=42 ttl=52 time=81.800 ms
+64 bytes from 1.1.1.1: icmp_seq=43 ttl=52 time=74.998 ms
+64 bytes from 1.1.1.1: icmp_seq=44 ttl=52 time=75.607 ms
+64 bytes from 1.1.1.1: icmp_seq=45 ttl=52 time=122.921 ms
+64 bytes from 1.1.1.1: icmp_seq=46 ttl=52 time=112.500 ms
+64 bytes from 1.1.1.1: icmp_seq=47 ttl=52 time=95.061 ms
+64 bytes from 1.1.1.1: icmp_seq=48 ttl=52 time=113.048 ms
+64 bytes from 1.1.1.1: icmp_seq=49 ttl=52 time=182.574 ms
+64 bytes from 1.1.1.1: icmp_seq=50 ttl=52 time=119.174 ms
+64 bytes from 1.1.1.1: icmp_seq=51 ttl=52 time=73.605 ms
+64 bytes from 1.1.1.1: icmp_seq=52 ttl=52 time=88.072 ms
+64 bytes from 1.1.1.1: icmp_seq=53 ttl=52 time=90.063 ms
+64 bytes from 1.1.1.1: icmp_seq=54 ttl=52 time=73.222 ms
+64 bytes from 1.1.1.1: icmp_seq=55 ttl=52 time=75.278 ms
+64 bytes from 1.1.1.1: icmp_seq=56 ttl=52 time=81.174 ms
+64 bytes from 1.1.1.1: icmp_seq=57 ttl=52 time=68.923 ms
+64 bytes from 1.1.1.1: icmp_seq=58 ttl=52 time=130.188 ms
+64 bytes from 1.1.1.1: icmp_seq=59 ttl=52 time=130.530 ms
+64 bytes from 1.1.1.1: icmp_seq=60 ttl=52 time=77.143 ms
+64 bytes from 1.1.1.1: icmp_seq=61 ttl=52 time=116.130 ms
+64 bytes from 1.1.1.1: icmp_seq=62 ttl=52 time=82.855 ms
+64 bytes from 1.1.1.1: icmp_seq=63 ttl=52 time=86.037 ms
+64 bytes from 1.1.1.1: icmp_seq=64 ttl=52 time=83.667 ms
+64 bytes from 1.1.1.1: icmp_seq=65 ttl=52 time=82.809 ms
+64 bytes from 1.1.1.1: icmp_seq=66 ttl=52 time=90.933 ms
+64 bytes from 1.1.1.1: icmp_seq=67 ttl=52 time=76.539 ms
+64 bytes from 1.1.1.1: icmp_seq=68 ttl=52 time=83.427 ms
+64 bytes from 1.1.1.1: icmp_seq=69 ttl=52 time=83.518 ms
+64 bytes from 1.1.1.1: icmp_seq=70 ttl=52 time=87.258 ms
+64 bytes from 1.1.1.1: icmp_seq=71 ttl=52 time=112.103 ms
+64 bytes from 1.1.1.1: icmp_seq=72 ttl=52 time=93.952 ms
+64 bytes from 1.1.1.1: icmp_seq=73 ttl=52 time=88.594 ms
+64 bytes from 1.1.1.1: icmp_seq=74 ttl=52 time=74.434 ms
+64 bytes from 1.1.1.1: icmp_seq=75 ttl=52 time=85.311 ms
+64 bytes from 1.1.1.1: icmp_seq=76 ttl=52 time=121.721 ms
+Request timeout for icmp_seq 77
+64 bytes from 1.1.1.1: icmp_seq=77 ttl=52 time=208.583 ms
+64 bytes from 1.1.1.1: icmp_seq=78 ttl=52 time=216.832 ms
+64 bytes from 1.1.1.1: icmp_seq=79 ttl=52 time=110.425 ms
+64 bytes from 1.1.1.1: icmp_seq=80 ttl=52 time=72.140 ms
+64 bytes from 1.1.1.1: icmp_seq=81 ttl=52 time=72.404 ms
+64 bytes from 1.1.1.1: icmp_seq=82 ttl=52 time=104.344 ms
+64 bytes from 1.1.1.1: icmp_seq=83 ttl=52 time=85.170 ms
+64 bytes from 1.1.1.1: icmp_seq=84 ttl=52 time=73.851 ms
+64 bytes from 1.1.1.1: icmp_seq=85 ttl=52 time=88.362 ms
+64 bytes from 1.1.1.1: icmp_seq=86 ttl=52 time=101.328 ms
+64 bytes from 1.1.1.1: icmp_seq=87 ttl=52 time=85.762 ms
+64 bytes from 1.1.1.1: icmp_seq=88 ttl=52 time=75.598 ms
+64 bytes from 1.1.1.1: icmp_seq=89 ttl=52 time=86.404 ms
+64 bytes from 1.1.1.1: icmp_seq=90 ttl=52 time=89.684 ms
+64 bytes from 1.1.1.1: icmp_seq=91 ttl=52 time=88.904 ms
+64 bytes from 1.1.1.1: icmp_seq=92 ttl=52 time=84.100 ms
+64 bytes from 1.1.1.1: icmp_seq=93 ttl=52 time=80.379 ms
+64 bytes from 1.1.1.1: icmp_seq=94 ttl=52 time=77.126 ms
+64 bytes from 1.1.1.1: icmp_seq=95 ttl=52 time=73.372 ms
+64 bytes from 1.1.1.1: icmp_seq=96 ttl=52 time=143.333 ms
+64 bytes from 1.1.1.1: icmp_seq=97 ttl=52 time=145.873 ms
+64 bytes from 1.1.1.1: icmp_seq=98 ttl=52 time=86.603 ms
+64 bytes from 1.1.1.1: icmp_seq=99 ttl=52 time=136.385 ms
+64 bytes from 1.1.1.1: icmp_seq=100 ttl=52 time=294.477 ms
+64 bytes from 1.1.1.1: icmp_seq=101 ttl=52 time=102.932 ms
+64 bytes from 1.1.1.1: icmp_seq=102 ttl=52 time=159.300 ms
+64 bytes from 1.1.1.1: icmp_seq=103 ttl=52 time=70.186 ms
+64 bytes from 1.1.1.1: icmp_seq=104 ttl=52 time=93.852 ms
+64 bytes from 1.1.1.1: icmp_seq=105 ttl=52 time=70.846 ms
+64 bytes from 1.1.1.1: icmp_seq=106 ttl=52 time=82.886 ms
+64 bytes from 1.1.1.1: icmp_seq=107 ttl=52 time=81.633 ms
+64 bytes from 1.1.1.1: icmp_seq=108 ttl=52 time=88.558 ms
+64 bytes from 1.1.1.1: icmp_seq=109 ttl=52 time=82.563 ms
+64 bytes from 1.1.1.1: icmp_seq=110 ttl=52 time=84.337 ms
+64 bytes from 1.1.1.1: icmp_seq=111 ttl=52 time=70.508 ms
+64 bytes from 1.1.1.1: icmp_seq=112 ttl=52 time=85.156 ms
+64 bytes from 1.1.1.1: icmp_seq=113 ttl=52 time=68.069 ms
+64 bytes from 1.1.1.1: icmp_seq=114 ttl=52 time=75.261 ms
+64 bytes from 1.1.1.1: icmp_seq=115 ttl=52 time=85.750 ms
+64 bytes from 1.1.1.1: icmp_seq=116 ttl=52 time=71.163 ms
+64 bytes from 1.1.1.1: icmp_seq=117 ttl=52 time=74.418 ms
+64 bytes from 1.1.1.1: icmp_seq=118 ttl=52 time=74.734 ms
+64 bytes from 1.1.1.1: icmp_seq=119 ttl=52 time=81.389 ms
+64 bytes from 1.1.1.1: icmp_seq=120 ttl=52 time=139.680 ms
+64 bytes from 1.1.1.1: icmp_seq=121 ttl=52 time=152.552 ms
+64 bytes from 1.1.1.1: icmp_seq=122 ttl=52 time=84.564 ms
+64 bytes from 1.1.1.1: icmp_seq=123 ttl=52 time=95.357 ms
+64 bytes from 1.1.1.1: icmp_seq=124 ttl=52 time=100.602 ms
+64 bytes from 1.1.1.1: icmp_seq=125 ttl=52 time=85.299 ms
+64 bytes from 1.1.1.1: icmp_seq=126 ttl=52 time=109.924 ms
+64 bytes from 1.1.1.1: icmp_seq=127 ttl=52 time=76.770 ms
+64 bytes from 1.1.1.1: icmp_seq=128 ttl=52 time=85.720 ms
+64 bytes from 1.1.1.1: icmp_seq=129 ttl=52 time=72.322 ms
+64 bytes from 1.1.1.1: icmp_seq=130 ttl=52 time=72.719 ms
+64 bytes from 1.1.1.1: icmp_seq=131 ttl=52 time=87.183 ms
+64 bytes from 1.1.1.1: icmp_seq=132 ttl=52 time=95.092 ms
+64 bytes from 1.1.1.1: icmp_seq=133 ttl=52 time=74.333 ms
+64 bytes from 1.1.1.1: icmp_seq=134 ttl=52 time=94.580 ms
+64 bytes from 1.1.1.1: icmp_seq=135 ttl=52 time=79.764 ms
+64 bytes from 1.1.1.1: icmp_seq=136 ttl=52 time=77.944 ms
+64 bytes from 1.1.1.1: icmp_seq=137 ttl=52 time=78.738 ms
+64 bytes from 1.1.1.1: icmp_seq=138 ttl=52 time=81.635 ms
+64 bytes from 1.1.1.1: icmp_seq=139 ttl=52 time=110.434 ms
+64 bytes from 1.1.1.1: icmp_seq=140 ttl=52 time=100.551 ms
+64 bytes from 1.1.1.1: icmp_seq=141 ttl=52 time=77.468 ms
+64 bytes from 1.1.1.1: icmp_seq=142 ttl=52 time=87.949 ms
+64 bytes from 1.1.1.1: icmp_seq=143 ttl=52 time=77.536 ms
+64 bytes from 1.1.1.1: icmp_seq=144 ttl=52 time=97.760 ms
+64 bytes from 1.1.1.1: icmp_seq=145 ttl=52 time=81.233 ms
+64 bytes from 1.1.1.1: icmp_seq=146 ttl=52 time=82.246 ms
+64 bytes from 1.1.1.1: icmp_seq=147 ttl=52 time=78.984 ms
+64 bytes from 1.1.1.1: icmp_seq=148 ttl=52 time=77.673 ms
+64 bytes from 1.1.1.1: icmp_seq=149 ttl=52 time=86.334 ms
+64 bytes from 1.1.1.1: icmp_seq=150 ttl=52 time=68.791 ms
+64 bytes from 1.1.1.1: icmp_seq=151 ttl=52 time=76.028 ms
+64 bytes from 1.1.1.1: icmp_seq=152 ttl=52 time=79.993 ms
+64 bytes from 1.1.1.1: icmp_seq=153 ttl=52 time=73.600 ms
+64 bytes from 1.1.1.1: icmp_seq=154 ttl=52 time=82.382 ms
+64 bytes from 1.1.1.1: icmp_seq=155 ttl=52 time=80.653 ms
+64 bytes from 1.1.1.1: icmp_seq=156 ttl=52 time=81.879 ms
+64 bytes from 1.1.1.1: icmp_seq=157 ttl=52 time=86.281 ms
+64 bytes from 1.1.1.1: icmp_seq=158 ttl=52 time=93.196 ms
+64 bytes from 1.1.1.1: icmp_seq=159 ttl=52 time=70.503 ms
+64 bytes from 1.1.1.1: icmp_seq=160 ttl=52 time=75.811 ms
+64 bytes from 1.1.1.1: icmp_seq=161 ttl=52 time=85.986 ms
+64 bytes from 1.1.1.1: icmp_seq=162 ttl=52 time=76.387 ms
+64 bytes from 1.1.1.1: icmp_seq=163 ttl=52 time=70.602 ms
+64 bytes from 1.1.1.1: icmp_seq=164 ttl=52 time=72.972 ms
+64 bytes from 1.1.1.1: icmp_seq=165 ttl=52 time=90.406 ms
+64 bytes from 1.1.1.1: icmp_seq=166 ttl=52 time=77.902 ms
+64 bytes from 1.1.1.1: icmp_seq=167 ttl=52 time=74.422 ms
+64 bytes from 1.1.1.1: icmp_seq=168 ttl=52 time=73.185 ms
+64 bytes from 1.1.1.1: icmp_seq=169 ttl=52 time=84.296 ms
+64 bytes from 1.1.1.1: icmp_seq=170 ttl=52 time=85.151 ms
+64 bytes from 1.1.1.1: icmp_seq=171 ttl=52 time=89.876 ms
+64 bytes from 1.1.1.1: icmp_seq=172 ttl=52 time=78.972 ms
+64 bytes from 1.1.1.1: icmp_seq=173 ttl=52 time=71.956 ms
+64 bytes from 1.1.1.1: icmp_seq=174 ttl=52 time=86.658 ms
+64 bytes from 1.1.1.1: icmp_seq=175 ttl=52 time=83.781 ms
+64 bytes from 1.1.1.1: icmp_seq=176 ttl=52 time=75.315 ms
+64 bytes from 1.1.1.1: icmp_seq=177 ttl=52 time=73.078 ms
+64 bytes from 1.1.1.1: icmp_seq=178 ttl=52 time=83.154 ms
+64 bytes from 1.1.1.1: icmp_seq=179 ttl=52 time=138.282 ms
+64 bytes from 1.1.1.1: icmp_seq=180 ttl=52 time=69.122 ms
+64 bytes from 1.1.1.1: icmp_seq=181 ttl=52 time=97.306 ms
+64 bytes from 1.1.1.1: icmp_seq=182 ttl=52 time=84.670 ms
+64 bytes from 1.1.1.1: icmp_seq=183 ttl=52 time=86.243 ms
+64 bytes from 1.1.1.1: icmp_seq=184 ttl=52 time=77.148 ms
+64 bytes from 1.1.1.1: icmp_seq=185 ttl=52 time=72.960 ms
+64 bytes from 1.1.1.1: icmp_seq=186 ttl=52 time=78.983 ms
+64 bytes from 1.1.1.1: icmp_seq=187 ttl=52 time=87.934 ms
+64 bytes from 1.1.1.1: icmp_seq=188 ttl=52 time=80.973 ms
+64 bytes from 1.1.1.1: icmp_seq=189 ttl=52 time=76.768 ms
+64 bytes from 1.1.1.1: icmp_seq=190 ttl=52 time=83.552 ms
+64 bytes from 1.1.1.1: icmp_seq=191 ttl=52 time=93.931 ms
+64 bytes from 1.1.1.1: icmp_seq=192 ttl=52 time=76.266 ms
+64 bytes from 1.1.1.1: icmp_seq=193 ttl=52 time=69.955 ms
+64 bytes from 1.1.1.1: icmp_seq=194 ttl=52 time=86.098 ms
+64 bytes from 1.1.1.1: icmp_seq=195 ttl=52 time=82.419 ms
+64 bytes from 1.1.1.1: icmp_seq=196 ttl=52 time=73.621 ms
+64 bytes from 1.1.1.1: icmp_seq=197 ttl=52 time=74.372 ms
+64 bytes from 1.1.1.1: icmp_seq=198 ttl=52 time=84.543 ms
+64 bytes from 1.1.1.1: icmp_seq=199 ttl=52 time=73.782 ms
+64 bytes from 1.1.1.1: icmp_seq=200 ttl=52 time=72.837 ms
+64 bytes from 1.1.1.1: icmp_seq=201 ttl=52 time=76.838 ms
+64 bytes from 1.1.1.1: icmp_seq=202 ttl=52 time=88.064 ms
+64 bytes from 1.1.1.1: icmp_seq=203 ttl=52 time=78.692 ms
+64 bytes from 1.1.1.1: icmp_seq=204 ttl=52 time=76.624 ms
+64 bytes from 1.1.1.1: icmp_seq=205 ttl=52 time=75.453 ms
+64 bytes from 1.1.1.1: icmp_seq=206 ttl=52 time=136.141 ms
+64 bytes from 1.1.1.1: icmp_seq=207 ttl=52 time=87.624 ms
+64 bytes from 1.1.1.1: icmp_seq=208 ttl=52 time=75.370 ms
+64 bytes from 1.1.1.1: icmp_seq=209 ttl=52 time=100.313 ms
+64 bytes from 1.1.1.1: icmp_seq=210 ttl=52 time=74.276 ms
+64 bytes from 1.1.1.1: icmp_seq=211 ttl=52 time=71.478 ms
+64 bytes from 1.1.1.1: icmp_seq=212 ttl=52 time=74.702 ms
+64 bytes from 1.1.1.1: icmp_seq=213 ttl=52 time=75.005 ms
+64 bytes from 1.1.1.1: icmp_seq=214 ttl=52 time=76.921 ms
+64 bytes from 1.1.1.1: icmp_seq=215 ttl=52 time=84.588 ms
+64 bytes from 1.1.1.1: icmp_seq=216 ttl=52 time=89.993 ms
+64 bytes from 1.1.1.1: icmp_seq=217 ttl=52 time=92.640 ms
+64 bytes from 1.1.1.1: icmp_seq=218 ttl=52 time=73.873 ms
+64 bytes from 1.1.1.1: icmp_seq=219 ttl=52 time=95.891 ms
+64 bytes from 1.1.1.1: icmp_seq=220 ttl=52 time=82.477 ms
+64 bytes from 1.1.1.1: icmp_seq=221 ttl=52 time=71.768 ms
+64 bytes from 1.1.1.1: icmp_seq=222 ttl=52 time=89.275 ms
+64 bytes from 1.1.1.1: icmp_seq=223 ttl=52 time=82.464 ms
+64 bytes from 1.1.1.1: icmp_seq=224 ttl=52 time=154.678 ms
+64 bytes from 1.1.1.1: icmp_seq=225 ttl=52 time=77.322 ms
+64 bytes from 1.1.1.1: icmp_seq=226 ttl=52 time=78.942 ms
+64 bytes from 1.1.1.1: icmp_seq=227 ttl=52 time=74.728 ms
+64 bytes from 1.1.1.1: icmp_seq=228 ttl=52 time=74.042 ms
+64 bytes from 1.1.1.1: icmp_seq=229 ttl=52 time=76.017 ms
+64 bytes from 1.1.1.1: icmp_seq=230 ttl=52 time=72.700 ms
+64 bytes from 1.1.1.1: icmp_seq=231 ttl=52 time=80.800 ms
+64 bytes from 1.1.1.1: icmp_seq=232 ttl=52 time=78.125 ms
+64 bytes from 1.1.1.1: icmp_seq=233 ttl=52 time=72.827 ms
+64 bytes from 1.1.1.1: icmp_seq=234 ttl=52 time=69.095 ms
+64 bytes from 1.1.1.1: icmp_seq=235 ttl=52 time=87.211 ms
+64 bytes from 1.1.1.1: icmp_seq=236 ttl=52 time=81.997 ms
+64 bytes from 1.1.1.1: icmp_seq=237 ttl=52 time=68.148 ms
+64 bytes from 1.1.1.1: icmp_seq=238 ttl=52 time=80.229 ms
+64 bytes from 1.1.1.1: icmp_seq=239 ttl=52 time=69.974 ms
+64 bytes from 1.1.1.1: icmp_seq=240 ttl=52 time=88.862 ms
+64 bytes from 1.1.1.1: icmp_seq=241 ttl=52 time=75.822 ms
+64 bytes from 1.1.1.1: icmp_seq=242 ttl=52 time=76.185 ms
+64 bytes from 1.1.1.1: icmp_seq=243 ttl=52 time=80.008 ms
+64 bytes from 1.1.1.1: icmp_seq=244 ttl=52 time=78.531 ms
+64 bytes from 1.1.1.1: icmp_seq=245 ttl=52 time=71.690 ms
+64 bytes from 1.1.1.1: icmp_seq=246 ttl=52 time=75.872 ms
+64 bytes from 1.1.1.1: icmp_seq=247 ttl=52 time=74.009 ms
+64 bytes from 1.1.1.1: icmp_seq=248 ttl=52 time=79.517 ms
+64 bytes from 1.1.1.1: icmp_seq=249 ttl=52 time=80.640 ms
+
+--- 1.1.1.1 ping statistics ---
+250 packets transmitted, 250 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 68.069/86.807/294.477/24.448 ms
+
+
+========================================
+Test: rapid_google
+Command: ping -c 250 -i 0.2 8.8.8.8
+Started: 2025-12-21 15:45:46
+========================================
+PING 8.8.8.8 (8.8.8.8): 56 data bytes
+64 bytes from 8.8.8.8: icmp_seq=0 ttl=113 time=56.651 ms
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=113 time=83.617 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=113 time=45.265 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=113 time=62.007 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=113 time=51.776 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=113 time=60.050 ms
+64 bytes from 8.8.8.8: icmp_seq=6 ttl=113 time=48.727 ms
+64 bytes from 8.8.8.8: icmp_seq=7 ttl=113 time=41.865 ms
+64 bytes from 8.8.8.8: icmp_seq=8 ttl=113 time=57.750 ms
+64 bytes from 8.8.8.8: icmp_seq=9 ttl=113 time=38.616 ms
+64 bytes from 8.8.8.8: icmp_seq=10 ttl=113 time=42.260 ms
+64 bytes from 8.8.8.8: icmp_seq=11 ttl=113 time=49.408 ms
+64 bytes from 8.8.8.8: icmp_seq=12 ttl=113 time=72.990 ms
+64 bytes from 8.8.8.8: icmp_seq=13 ttl=113 time=61.368 ms
+64 bytes from 8.8.8.8: icmp_seq=14 ttl=113 time=66.791 ms
+64 bytes from 8.8.8.8: icmp_seq=15 ttl=113 time=48.796 ms
+64 bytes from 8.8.8.8: icmp_seq=16 ttl=113 time=58.046 ms
+64 bytes from 8.8.8.8: icmp_seq=17 ttl=113 time=45.106 ms
+64 bytes from 8.8.8.8: icmp_seq=18 ttl=113 time=45.889 ms
+64 bytes from 8.8.8.8: icmp_seq=19 ttl=113 time=59.499 ms
+64 bytes from 8.8.8.8: icmp_seq=20 ttl=113 time=49.363 ms
+64 bytes from 8.8.8.8: icmp_seq=21 ttl=113 time=46.246 ms
+64 bytes from 8.8.8.8: icmp_seq=22 ttl=113 time=71.565 ms
+64 bytes from 8.8.8.8: icmp_seq=23 ttl=113 time=47.179 ms
+64 bytes from 8.8.8.8: icmp_seq=24 ttl=113 time=40.988 ms
+64 bytes from 8.8.8.8: icmp_seq=25 ttl=113 time=43.269 ms
+64 bytes from 8.8.8.8: icmp_seq=26 ttl=113 time=52.666 ms
+64 bytes from 8.8.8.8: icmp_seq=27 ttl=113 time=51.539 ms
+64 bytes from 8.8.8.8: icmp_seq=28 ttl=113 time=47.701 ms
+64 bytes from 8.8.8.8: icmp_seq=29 ttl=113 time=64.277 ms
+64 bytes from 8.8.8.8: icmp_seq=30 ttl=113 time=44.474 ms
+64 bytes from 8.8.8.8: icmp_seq=31 ttl=113 time=54.442 ms
+64 bytes from 8.8.8.8: icmp_seq=32 ttl=113 time=46.033 ms
+64 bytes from 8.8.8.8: icmp_seq=33 ttl=113 time=45.443 ms
+64 bytes from 8.8.8.8: icmp_seq=34 ttl=113 time=49.352 ms
+64 bytes from 8.8.8.8: icmp_seq=35 ttl=113 time=48.094 ms
+64 bytes from 8.8.8.8: icmp_seq=36 ttl=113 time=48.656 ms
+64 bytes from 8.8.8.8: icmp_seq=37 ttl=113 time=47.729 ms
+64 bytes from 8.8.8.8: icmp_seq=38 ttl=113 time=42.088 ms
+64 bytes from 8.8.8.8: icmp_seq=39 ttl=113 time=46.529 ms
+64 bytes from 8.8.8.8: icmp_seq=40 ttl=113 time=47.870 ms
+64 bytes from 8.8.8.8: icmp_seq=41 ttl=113 time=55.517 ms
+64 bytes from 8.8.8.8: icmp_seq=42 ttl=113 time=52.602 ms
+64 bytes from 8.8.8.8: icmp_seq=43 ttl=113 time=51.259 ms
+64 bytes from 8.8.8.8: icmp_seq=44 ttl=113 time=43.590 ms
+64 bytes from 8.8.8.8: icmp_seq=45 ttl=113 time=38.737 ms
+64 bytes from 8.8.8.8: icmp_seq=46 ttl=113 time=56.930 ms
+64 bytes from 8.8.8.8: icmp_seq=47 ttl=113 time=58.826 ms
+64 bytes from 8.8.8.8: icmp_seq=48 ttl=113 time=41.708 ms
+64 bytes from 8.8.8.8: icmp_seq=49 ttl=113 time=40.932 ms
+64 bytes from 8.8.8.8: icmp_seq=50 ttl=113 time=49.206 ms
+64 bytes from 8.8.8.8: icmp_seq=51 ttl=113 time=45.370 ms
+64 bytes from 8.8.8.8: icmp_seq=52 ttl=113 time=46.498 ms
+64 bytes from 8.8.8.8: icmp_seq=53 ttl=113 time=49.811 ms
+64 bytes from 8.8.8.8: icmp_seq=54 ttl=113 time=48.814 ms
+64 bytes from 8.8.8.8: icmp_seq=55 ttl=113 time=40.051 ms
+64 bytes from 8.8.8.8: icmp_seq=56 ttl=113 time=48.634 ms
+64 bytes from 8.8.8.8: icmp_seq=57 ttl=113 time=50.449 ms
+64 bytes from 8.8.8.8: icmp_seq=58 ttl=113 time=54.332 ms
+64 bytes from 8.8.8.8: icmp_seq=59 ttl=113 time=46.953 ms
+64 bytes from 8.8.8.8: icmp_seq=60 ttl=113 time=46.814 ms
+64 bytes from 8.8.8.8: icmp_seq=61 ttl=113 time=39.476 ms
+64 bytes from 8.8.8.8: icmp_seq=62 ttl=113 time=41.953 ms
+64 bytes from 8.8.8.8: icmp_seq=63 ttl=113 time=40.857 ms
+64 bytes from 8.8.8.8: icmp_seq=64 ttl=113 time=43.893 ms
+64 bytes from 8.8.8.8: icmp_seq=65 ttl=113 time=56.464 ms
+64 bytes from 8.8.8.8: icmp_seq=66 ttl=113 time=38.616 ms
+64 bytes from 8.8.8.8: icmp_seq=67 ttl=113 time=52.755 ms
+64 bytes from 8.8.8.8: icmp_seq=68 ttl=113 time=44.084 ms
+64 bytes from 8.8.8.8: icmp_seq=69 ttl=113 time=47.676 ms
+64 bytes from 8.8.8.8: icmp_seq=70 ttl=113 time=40.358 ms
+64 bytes from 8.8.8.8: icmp_seq=71 ttl=113 time=57.202 ms
+64 bytes from 8.8.8.8: icmp_seq=72 ttl=113 time=48.879 ms
+64 bytes from 8.8.8.8: icmp_seq=73 ttl=113 time=53.176 ms
+64 bytes from 8.8.8.8: icmp_seq=74 ttl=113 time=41.504 ms
+64 bytes from 8.8.8.8: icmp_seq=75 ttl=113 time=49.365 ms
+64 bytes from 8.8.8.8: icmp_seq=76 ttl=113 time=40.006 ms
+64 bytes from 8.8.8.8: icmp_seq=77 ttl=113 time=38.457 ms
+64 bytes from 8.8.8.8: icmp_seq=78 ttl=113 time=49.766 ms
+64 bytes from 8.8.8.8: icmp_seq=79 ttl=113 time=44.131 ms
+64 bytes from 8.8.8.8: icmp_seq=80 ttl=113 time=47.236 ms
+64 bytes from 8.8.8.8: icmp_seq=81 ttl=113 time=49.812 ms
+64 bytes from 8.8.8.8: icmp_seq=82 ttl=113 time=39.439 ms
+64 bytes from 8.8.8.8: icmp_seq=83 ttl=113 time=39.366 ms
+64 bytes from 8.8.8.8: icmp_seq=84 ttl=113 time=43.291 ms
+64 bytes from 8.8.8.8: icmp_seq=85 ttl=113 time=46.336 ms
+64 bytes from 8.8.8.8: icmp_seq=86 ttl=113 time=41.309 ms
+64 bytes from 8.8.8.8: icmp_seq=87 ttl=113 time=43.833 ms
+64 bytes from 8.8.8.8: icmp_seq=88 ttl=113 time=52.857 ms
+64 bytes from 8.8.8.8: icmp_seq=89 ttl=113 time=42.501 ms
+64 bytes from 8.8.8.8: icmp_seq=90 ttl=113 time=54.553 ms
+64 bytes from 8.8.8.8: icmp_seq=91 ttl=113 time=47.515 ms
+64 bytes from 8.8.8.8: icmp_seq=92 ttl=113 time=43.633 ms
+64 bytes from 8.8.8.8: icmp_seq=93 ttl=113 time=40.458 ms
+64 bytes from 8.8.8.8: icmp_seq=94 ttl=113 time=48.421 ms
+64 bytes from 8.8.8.8: icmp_seq=95 ttl=113 time=58.348 ms
+64 bytes from 8.8.8.8: icmp_seq=96 ttl=113 time=57.079 ms
+64 bytes from 8.8.8.8: icmp_seq=97 ttl=113 time=49.537 ms
+64 bytes from 8.8.8.8: icmp_seq=98 ttl=113 time=40.584 ms
+64 bytes from 8.8.8.8: icmp_seq=99 ttl=113 time=39.221 ms
+64 bytes from 8.8.8.8: icmp_seq=100 ttl=113 time=47.044 ms
+64 bytes from 8.8.8.8: icmp_seq=101 ttl=113 time=46.399 ms
+64 bytes from 8.8.8.8: icmp_seq=102 ttl=113 time=55.487 ms
+64 bytes from 8.8.8.8: icmp_seq=103 ttl=113 time=52.309 ms
+64 bytes from 8.8.8.8: icmp_seq=104 ttl=113 time=40.141 ms
+64 bytes from 8.8.8.8: icmp_seq=105 ttl=113 time=61.707 ms
+64 bytes from 8.8.8.8: icmp_seq=106 ttl=113 time=54.483 ms
+64 bytes from 8.8.8.8: icmp_seq=107 ttl=113 time=46.416 ms
+64 bytes from 8.8.8.8: icmp_seq=108 ttl=113 time=48.001 ms
+64 bytes from 8.8.8.8: icmp_seq=109 ttl=113 time=54.019 ms
+64 bytes from 8.8.8.8: icmp_seq=110 ttl=113 time=47.637 ms
+64 bytes from 8.8.8.8: icmp_seq=111 ttl=113 time=43.888 ms
+64 bytes from 8.8.8.8: icmp_seq=112 ttl=113 time=53.295 ms
+64 bytes from 8.8.8.8: icmp_seq=113 ttl=113 time=52.364 ms
+64 bytes from 8.8.8.8: icmp_seq=114 ttl=113 time=38.011 ms
+64 bytes from 8.8.8.8: icmp_seq=115 ttl=113 time=53.916 ms
+64 bytes from 8.8.8.8: icmp_seq=116 ttl=113 time=66.795 ms
+64 bytes from 8.8.8.8: icmp_seq=117 ttl=113 time=51.796 ms
+64 bytes from 8.8.8.8: icmp_seq=118 ttl=113 time=52.709 ms
+64 bytes from 8.8.8.8: icmp_seq=119 ttl=113 time=50.554 ms
+64 bytes from 8.8.8.8: icmp_seq=120 ttl=113 time=44.290 ms
+64 bytes from 8.8.8.8: icmp_seq=121 ttl=113 time=58.197 ms
+64 bytes from 8.8.8.8: icmp_seq=122 ttl=113 time=66.713 ms
+64 bytes from 8.8.8.8: icmp_seq=123 ttl=113 time=40.842 ms
+64 bytes from 8.8.8.8: icmp_seq=124 ttl=113 time=50.319 ms
+64 bytes from 8.8.8.8: icmp_seq=125 ttl=113 time=45.317 ms
+64 bytes from 8.8.8.8: icmp_seq=126 ttl=113 time=91.958 ms
+64 bytes from 8.8.8.8: icmp_seq=127 ttl=113 time=65.487 ms
+64 bytes from 8.8.8.8: icmp_seq=128 ttl=113 time=45.306 ms
+64 bytes from 8.8.8.8: icmp_seq=129 ttl=113 time=46.836 ms
+64 bytes from 8.8.8.8: icmp_seq=130 ttl=113 time=72.191 ms
+64 bytes from 8.8.8.8: icmp_seq=131 ttl=113 time=114.028 ms
+64 bytes from 8.8.8.8: icmp_seq=132 ttl=113 time=58.126 ms
+64 bytes from 8.8.8.8: icmp_seq=133 ttl=113 time=45.574 ms
+64 bytes from 8.8.8.8: icmp_seq=134 ttl=113 time=42.405 ms
+64 bytes from 8.8.8.8: icmp_seq=135 ttl=113 time=57.271 ms
+64 bytes from 8.8.8.8: icmp_seq=136 ttl=113 time=93.828 ms
+64 bytes from 8.8.8.8: icmp_seq=137 ttl=113 time=47.006 ms
+64 bytes from 8.8.8.8: icmp_seq=138 ttl=113 time=42.356 ms
+64 bytes from 8.8.8.8: icmp_seq=139 ttl=113 time=66.286 ms
+64 bytes from 8.8.8.8: icmp_seq=140 ttl=113 time=53.910 ms
+64 bytes from 8.8.8.8: icmp_seq=141 ttl=113 time=122.665 ms
+64 bytes from 8.8.8.8: icmp_seq=142 ttl=113 time=60.711 ms
+64 bytes from 8.8.8.8: icmp_seq=143 ttl=113 time=49.988 ms
+64 bytes from 8.8.8.8: icmp_seq=144 ttl=113 time=56.551 ms
+64 bytes from 8.8.8.8: icmp_seq=145 ttl=113 time=65.496 ms
+64 bytes from 8.8.8.8: icmp_seq=146 ttl=113 time=56.354 ms
+64 bytes from 8.8.8.8: icmp_seq=147 ttl=113 time=46.789 ms
+64 bytes from 8.8.8.8: icmp_seq=148 ttl=113 time=47.967 ms
+64 bytes from 8.8.8.8: icmp_seq=149 ttl=113 time=39.757 ms
+64 bytes from 8.8.8.8: icmp_seq=150 ttl=113 time=74.604 ms
+64 bytes from 8.8.8.8: icmp_seq=151 ttl=113 time=49.281 ms
+64 bytes from 8.8.8.8: icmp_seq=152 ttl=113 time=49.075 ms
+64 bytes from 8.8.8.8: icmp_seq=153 ttl=113 time=81.433 ms
+64 bytes from 8.8.8.8: icmp_seq=154 ttl=113 time=46.791 ms
+64 bytes from 8.8.8.8: icmp_seq=155 ttl=113 time=38.845 ms
+64 bytes from 8.8.8.8: icmp_seq=156 ttl=113 time=53.223 ms
+64 bytes from 8.8.8.8: icmp_seq=157 ttl=113 time=60.997 ms
+64 bytes from 8.8.8.8: icmp_seq=158 ttl=113 time=61.411 ms
+64 bytes from 8.8.8.8: icmp_seq=159 ttl=113 time=59.936 ms
+64 bytes from 8.8.8.8: icmp_seq=160 ttl=113 time=58.561 ms
+64 bytes from 8.8.8.8: icmp_seq=161 ttl=113 time=63.358 ms
+64 bytes from 8.8.8.8: icmp_seq=162 ttl=113 time=96.718 ms
+64 bytes from 8.8.8.8: icmp_seq=163 ttl=113 time=45.863 ms
+64 bytes from 8.8.8.8: icmp_seq=164 ttl=113 time=51.214 ms
+64 bytes from 8.8.8.8: icmp_seq=165 ttl=113 time=49.160 ms
+64 bytes from 8.8.8.8: icmp_seq=166 ttl=113 time=99.715 ms
+64 bytes from 8.8.8.8: icmp_seq=167 ttl=113 time=141.528 ms
+64 bytes from 8.8.8.8: icmp_seq=168 ttl=113 time=59.036 ms
+64 bytes from 8.8.8.8: icmp_seq=169 ttl=113 time=57.689 ms
+64 bytes from 8.8.8.8: icmp_seq=170 ttl=113 time=65.907 ms
+64 bytes from 8.8.8.8: icmp_seq=171 ttl=113 time=114.569 ms
+64 bytes from 8.8.8.8: icmp_seq=172 ttl=113 time=167.631 ms
+64 bytes from 8.8.8.8: icmp_seq=173 ttl=113 time=123.027 ms
+64 bytes from 8.8.8.8: icmp_seq=174 ttl=113 time=88.961 ms
+64 bytes from 8.8.8.8: icmp_seq=175 ttl=113 time=104.363 ms
+64 bytes from 8.8.8.8: icmp_seq=176 ttl=113 time=94.945 ms
+64 bytes from 8.8.8.8: icmp_seq=177 ttl=113 time=151.843 ms
+64 bytes from 8.8.8.8: icmp_seq=178 ttl=113 time=79.013 ms
+64 bytes from 8.8.8.8: icmp_seq=179 ttl=113 time=58.318 ms
+64 bytes from 8.8.8.8: icmp_seq=180 ttl=113 time=72.195 ms
+64 bytes from 8.8.8.8: icmp_seq=181 ttl=113 time=46.686 ms
+64 bytes from 8.8.8.8: icmp_seq=182 ttl=113 time=54.372 ms
+64 bytes from 8.8.8.8: icmp_seq=183 ttl=113 time=49.804 ms
+64 bytes from 8.8.8.8: icmp_seq=184 ttl=113 time=59.705 ms
+64 bytes from 8.8.8.8: icmp_seq=185 ttl=113 time=58.036 ms
+64 bytes from 8.8.8.8: icmp_seq=186 ttl=113 time=63.057 ms
+64 bytes from 8.8.8.8: icmp_seq=187 ttl=113 time=46.388 ms
+64 bytes from 8.8.8.8: icmp_seq=188 ttl=113 time=47.157 ms
+64 bytes from 8.8.8.8: icmp_seq=189 ttl=113 time=67.142 ms
+64 bytes from 8.8.8.8: icmp_seq=190 ttl=113 time=44.809 ms
+64 bytes from 8.8.8.8: icmp_seq=191 ttl=113 time=54.845 ms
+64 bytes from 8.8.8.8: icmp_seq=192 ttl=113 time=48.056 ms
+64 bytes from 8.8.8.8: icmp_seq=193 ttl=113 time=82.193 ms
+64 bytes from 8.8.8.8: icmp_seq=194 ttl=113 time=80.323 ms
+64 bytes from 8.8.8.8: icmp_seq=195 ttl=113 time=42.611 ms
+64 bytes from 8.8.8.8: icmp_seq=196 ttl=113 time=78.979 ms
+64 bytes from 8.8.8.8: icmp_seq=197 ttl=113 time=51.045 ms
+64 bytes from 8.8.8.8: icmp_seq=198 ttl=113 time=102.793 ms
+64 bytes from 8.8.8.8: icmp_seq=199 ttl=113 time=63.763 ms
+64 bytes from 8.8.8.8: icmp_seq=200 ttl=113 time=49.448 ms
+64 bytes from 8.8.8.8: icmp_seq=201 ttl=113 time=42.620 ms
+64 bytes from 8.8.8.8: icmp_seq=202 ttl=113 time=50.217 ms
+64 bytes from 8.8.8.8: icmp_seq=203 ttl=113 time=126.509 ms
+64 bytes from 8.8.8.8: icmp_seq=204 ttl=113 time=64.053 ms
+64 bytes from 8.8.8.8: icmp_seq=205 ttl=113 time=51.631 ms
+64 bytes from 8.8.8.8: icmp_seq=206 ttl=113 time=47.332 ms
+64 bytes from 8.8.8.8: icmp_seq=207 ttl=113 time=57.742 ms
+64 bytes from 8.8.8.8: icmp_seq=208 ttl=113 time=110.633 ms
+64 bytes from 8.8.8.8: icmp_seq=209 ttl=113 time=64.224 ms
+64 bytes from 8.8.8.8: icmp_seq=210 ttl=113 time=46.164 ms
+64 bytes from 8.8.8.8: icmp_seq=211 ttl=113 time=47.549 ms
+64 bytes from 8.8.8.8: icmp_seq=212 ttl=113 time=47.130 ms
+64 bytes from 8.8.8.8: icmp_seq=213 ttl=113 time=50.944 ms
+64 bytes from 8.8.8.8: icmp_seq=214 ttl=113 time=65.075 ms
+64 bytes from 8.8.8.8: icmp_seq=215 ttl=113 time=69.440 ms
+64 bytes from 8.8.8.8: icmp_seq=216 ttl=113 time=61.972 ms
+64 bytes from 8.8.8.8: icmp_seq=217 ttl=113 time=51.128 ms
+64 bytes from 8.8.8.8: icmp_seq=218 ttl=113 time=47.379 ms
+64 bytes from 8.8.8.8: icmp_seq=219 ttl=113 time=60.824 ms
+64 bytes from 8.8.8.8: icmp_seq=220 ttl=113 time=50.994 ms
+64 bytes from 8.8.8.8: icmp_seq=221 ttl=113 time=44.106 ms
+64 bytes from 8.8.8.8: icmp_seq=222 ttl=113 time=47.298 ms
+64 bytes from 8.8.8.8: icmp_seq=223 ttl=113 time=49.541 ms
+64 bytes from 8.8.8.8: icmp_seq=224 ttl=113 time=49.869 ms
+64 bytes from 8.8.8.8: icmp_seq=225 ttl=113 time=56.532 ms
+64 bytes from 8.8.8.8: icmp_seq=226 ttl=113 time=54.600 ms
+64 bytes from 8.8.8.8: icmp_seq=227 ttl=113 time=62.256 ms
+64 bytes from 8.8.8.8: icmp_seq=228 ttl=113 time=60.009 ms
+64 bytes from 8.8.8.8: icmp_seq=229 ttl=113 time=87.567 ms
+64 bytes from 8.8.8.8: icmp_seq=230 ttl=113 time=43.771 ms
+64 bytes from 8.8.8.8: icmp_seq=231 ttl=113 time=53.219 ms
+64 bytes from 8.8.8.8: icmp_seq=232 ttl=113 time=42.366 ms
+64 bytes from 8.8.8.8: icmp_seq=233 ttl=113 time=58.630 ms
+64 bytes from 8.8.8.8: icmp_seq=234 ttl=113 time=105.338 ms
+64 bytes from 8.8.8.8: icmp_seq=235 ttl=113 time=48.006 ms
+64 bytes from 8.8.8.8: icmp_seq=236 ttl=113 time=43.824 ms
+64 bytes from 8.8.8.8: icmp_seq=237 ttl=113 time=67.174 ms
+64 bytes from 8.8.8.8: icmp_seq=238 ttl=113 time=47.640 ms
+64 bytes from 8.8.8.8: icmp_seq=239 ttl=113 time=93.379 ms
+64 bytes from 8.8.8.8: icmp_seq=240 ttl=113 time=52.353 ms
+64 bytes from 8.8.8.8: icmp_seq=241 ttl=113 time=46.997 ms
+64 bytes from 8.8.8.8: icmp_seq=242 ttl=113 time=53.063 ms
+64 bytes from 8.8.8.8: icmp_seq=243 ttl=113 time=52.722 ms
+64 bytes from 8.8.8.8: icmp_seq=244 ttl=113 time=130.667 ms
+64 bytes from 8.8.8.8: icmp_seq=245 ttl=113 time=48.862 ms
+64 bytes from 8.8.8.8: icmp_seq=246 ttl=113 time=50.462 ms
+64 bytes from 8.8.8.8: icmp_seq=247 ttl=113 time=75.999 ms
+64 bytes from 8.8.8.8: icmp_seq=248 ttl=113 time=51.771 ms
+64 bytes from 8.8.8.8: icmp_seq=249 ttl=113 time=46.266 ms
+
+--- 8.8.8.8 ping statistics ---
+250 packets transmitted, 250 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 38.011/57.011/167.631/19.989 ms
+
+
+========================================
+Speed Test: Cloudflare_10MB
+URL: https://speed.cloudflare.com/__down?bytes=10000000
+Expected size: 10000000 bytes
+Started: 2025-12-21 15:46:37
+========================================
+Downloaded: 10000000 bytes in 1.407095s
+Speed: 56.85 Mbps
+
+
+========================================
+Speed Test: Cloudflare_25MB
+URL: https://speed.cloudflare.com/__down?bytes=25000000
+Expected size: 25000000 bytes
+Started: 2025-12-21 15:46:38
+========================================
+Downloaded: 25000000 bytes in 3.803480s
+Speed: 52.58 Mbps
+
+
+========================================
+Speed Test: Hetzner_100MB
+URL: https://speed.hetzner.de/100MB.bin
+Expected size: 104857600 bytes
+Started: 2025-12-21 15:46:42
+========================================
+Download failed: connection error
+
+
+========================================
+DNS Resolution Tests
+========================================
+DNS test: Cloudflare (1.1.1.1) -> 190ms (success: true)
+DNS test: Google (8.8.8.8) -> 143ms (success: true)
+DNS test: Quad9 (9.9.9.9) -> 120ms (success: true)
