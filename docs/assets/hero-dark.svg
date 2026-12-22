@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="t d">
+<title id="t">Router Placement Analyzer</title>
+<desc id="d">A floor plan with a router moving from spot to spot. Each spot gets a score out of 100: living room 56, Bedroom A by the outlet 65, Bedroom B 53, and Bedroom A by the window 85, the best, where the router stays.</desc>
+<style>@keyframes go{0%,12.4%{transform:translate(150px,400px)}20%,32.4%{transform:translate(366px,252px)}40%,52.4%{transform:translate(545px,212px)}60%,72.4%{transform:translate(470px,414px)}80%,100%{transform:translate(545px,212px)}}@keyframes show{from{opacity:0}to{opacity:1}}.r{animation:go 9s cubic-bezier(.2,.7,.2,1) .5s backwards}.n{animation:show .6s ease-out backwards}.n1{animation-delay:1s}.n2{animation-delay:2.8s}.n4{animation-delay:6.4s}.n5{animation-delay:8.2s}@media (prefers-reduced-motion:reduce){.r,.n{animation:none}}</style>
+<rect x="1" y="1" width="638" height="518" rx="18" fill="#12191c" stroke="#2b383d" stroke-width="1.5"/>
+<g transform="translate(28 30) scale(0.14844)"><defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2ba7bd"/><stop offset="1" stop-color="#167c92"/></linearGradient></defs><rect width="512" height="512" rx="115" fill="url(#tile)"/><g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><path d="M236 110H110v292h292V276"/><path d="M232 402v-96"/><path d="M288 224a74 74 0 0 1 0-104M392 224a74 74 0 0 0 0-104"/></g><circle cx="340" cy="172" r="27" fill="#fff"/></g>
+<text x="124" y="64" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e8eff1" text-anchor="start" letter-spacing="-0.64">Router Placement Analyzer</text>
+<text x="124" y="97" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#9fb0b6" text-anchor="start">Test each spot. Keep the best one.</text>
+<path d="M500 146H34V488H606V146H590" fill="none" stroke="#60757d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M506 146h78" stroke="#4cc4d9" stroke-width="4"/>
+<path d="M300 146v138M300 356v132M300 330H424M496 330h110" fill="none" stroke="#60757d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="186" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#9fb0b6" text-anchor="start">Living room</text>
+<text x="322" y="186" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#9fb0b6" text-anchor="start">Bedroom A</text>
+<text x="322" y="370" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#9fb0b6" text-anchor="start">Bedroom B</text>
+<text x="545" y="134" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#4cc4d9" text-anchor="middle">window</text>
+<circle cx="150" cy="400" r="9" fill="none" stroke="#9fb0b6" stroke-width="3"/>
+<circle cx="366" cy="252" r="9" fill="none" stroke="#9fb0b6" stroke-width="3"/>
+<circle cx="470" cy="414" r="9" fill="none" stroke="#9fb0b6" stroke-width="3"/>
+<text x="150" y="456" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n1">56</text>
+<text x="366" y="306" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n2">65</text>
+<text x="470" y="468" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n4">53</text>
+<text x="545" y="286" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n5">85</text>
+<g class="r" transform="translate(545 212)"><circle r="17" fill="#4cc4d9"/><circle r="5.5" fill="#12191c"/><g fill="none" stroke="#4cc4d9" stroke-width="3.5" stroke-linecap="round"><path d="M-19.6 -19.6a28 28 0 0 0 0 39.2M19.6 -19.6a28 28 0 0 1 0 39.2"/><path d="M-28.7 -28.7a41 41 0 0 0 0 57.4M28.7 -28.7a41 41 0 0 1 0 57.4"/></g></g>
+</svg>
