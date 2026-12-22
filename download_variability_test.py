@@ -151,7 +151,7 @@ def analyze_and_plot(results):
 
     # Create the plot
     fig, axes = plt.subplots(2, 1, figsize=(14, 10))
-    fig.suptitle('Download Speed Variability Test (120 seconds)\nYousefs Room Near Window',
+    fig.suptitle('Download Speed Variability Test (120 seconds)',
                  fontsize=16, fontweight='bold')
 
     # Top plot: Individual measurements
