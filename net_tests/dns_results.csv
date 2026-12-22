@@ -2,15 +2,15 @@ timestamp,location,dns_server,dns_name,query_time_ms,success
 20251221_153817,Living Room Near Outlet,1.1.1.1,Cloudflare,190,true
 20251221_153817,Living Room Near Outlet,8.8.8.8,Google,143,true
 20251221_153817,Living Room Near Outlet,9.9.9.9,Quad9,120,true
-20251221_155054,Yousefs Room Near Outlet,1.1.1.1,Cloudflare,179,true
-20251221_155054,Yousefs Room Near Outlet,8.8.8.8,Google,301,true
-20251221_155054,Yousefs Room Near Outlet,9.9.9.9,Quad9,106,true
-20251221_160256,Yousefs Room Near Window,1.1.1.1,Cloudflare,158,true
-20251221_160256,Yousefs Room Near Window,8.8.8.8,Google,257,true
-20251221_160256,Yousefs Room Near Window,9.9.9.9,Quad9,100,true
-20251221_161418,Moms Room,1.1.1.1,Cloudflare,153,true
-20251221_161418,Moms Room,8.8.8.8,Google,289,true
-20251221_161418,Moms Room,9.9.9.9,Quad9,120,true
-20251221_163150,Yousefs Room Window (Retest),1.1.1.1,Cloudflare,151,true
-20251221_163150,Yousefs Room Window (Retest),8.8.8.8,Google,252,true
-20251221_163150,Yousefs Room Window (Retest),9.9.9.9,Quad9,122,true
+20251221_155054,Bedroom A Near Outlet,1.1.1.1,Cloudflare,179,true
+20251221_155054,Bedroom A Near Outlet,8.8.8.8,Google,301,true
+20251221_155054,Bedroom A Near Outlet,9.9.9.9,Quad9,106,true
+20251221_160256,Bedroom A Near Window,1.1.1.1,Cloudflare,158,true
+20251221_160256,Bedroom A Near Window,8.8.8.8,Google,257,true
+20251221_160256,Bedroom A Near Window,9.9.9.9,Quad9,100,true
+20251221_161418,Bedroom B,1.1.1.1,Cloudflare,153,true
+20251221_161418,Bedroom B,8.8.8.8,Google,289,true
+20251221_161418,Bedroom B,9.9.9.9,Quad9,120,true
+20251221_163150,Bedroom A Window (Retest),1.1.1.1,Cloudflare,151,true
+20251221_163150,Bedroom A Window (Retest),8.8.8.8,Google,252,true
+20251221_163150,Bedroom A Window (Retest),9.9.9.9,Quad9,122,true

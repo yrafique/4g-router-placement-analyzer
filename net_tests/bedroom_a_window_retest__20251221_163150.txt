@@ -1,6 +1,6 @@
 Comprehensive Network Stability Test Results
 =============================================
-Location: Yousefs Room Window (Retest)
+Location: Bedroom A Window (Retest)
 Date: 2025-12-21 16:31:50
 Hostname: Mac
 
