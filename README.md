@@ -58,8 +58,8 @@ names are generic. The living room was not slow, at 55 Mbps, but 40 of its
 You need macOS and Python 3. See the charts from the included measurements first:
 
 ```bash
-git clone https://github.com/yrafique/Network-Tools-Router-Placement-Analyzer.git
-cd Network-Tools-Router-Placement-Analyzer
+git clone https://github.com/yrafique/4g-router-placement-analyzer.git
+cd 4g-router-placement-analyzer
 pip3 install -r requirements.txt
 python3 plot_results.py
 ```
