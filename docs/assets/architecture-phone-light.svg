@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 792" width="390" height="792" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Architecture</title>
+<desc id="d">wifi_cell_stability_test.sh sends pings, downloads and DNS lookups through the 4G router to public servers, and adds a row per test to CSV files in net_tests. plot_results.py reads them, scores each spot and writes charts.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="390" height="792" rx="18" fill="#f6f8fa"/>
+<rect x="16" y="16" width="358" height="254" rx="16" fill="#e9edf1" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="32" y="42" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">wifi_cell_stability_test.sh</text>
+<rect x="30" y="58" width="330" height="58" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="46" y="83" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">ping</text>
+<text x="46" y="103" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">900 echoes, six runs</text>
+<text x="344" y="93" font-size="13" font-weight="600" fill="#0f6d80" text-anchor="end" xml:space="preserve">ICMP echo</text>
+<rect x="30" y="126" width="330" height="58" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="46" y="151" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">curl</text>
+<text x="46" y="171" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">three timed downloads</text>
+<text x="344" y="161" font-size="13" font-weight="600" fill="#0f6d80" text-anchor="end" xml:space="preserve">HTTPS, TCP 443</text>
+<rect x="30" y="194" width="330" height="58" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="46" y="219" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">nslookup</text>
+<text x="46" y="239" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">three lookups</text>
+<text x="344" y="229" font-size="13" font-weight="600" fill="#0f6d80" text-anchor="end" xml:space="preserve">DNS, UDP 53</text>
+<path d="M101 272L101 299.2" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101 304L96.5 295L105.5 295Z" fill="#0f6d80"/>
+<text x="110" y="292" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">probes go out</text>
+<path d="M289 272L289 393.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289 398L284.5 389L293.5 389Z" fill="#59636e"/>
+<rect x="16" y="306" width="170" height="58" rx="12" fill="#30b0c7" filter="url(#shadow)"/>
+<text x="101" y="330.84" font-size="14.3" font-weight="700" fill="#04262d" text-anchor="middle" xml:space="preserve">4G router</text>
+<text x="101" y="349.04" font-size="13" font-weight="400" fill="#04262d" text-anchor="middle" xml:space="preserve">the part you move</text>
+<text x="281" y="334" font-size="13" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">one CSV row</text>
+<text x="281" y="351" font-size="13" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">per test</text>
+<path d="M101 366L101 393.2" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101 398L96.5 389L105.5 389Z" fill="#0f6d80"/>
+<rect x="16" y="400" width="170" height="138" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="30" y="424" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Public servers</text>
+<text x="30" y="446" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Cloudflare 1.1.1.1</text>
+<text x="30" y="465" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Google 8.8.8.8</text>
+<text x="30" y="484" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Quad9 9.9.9.9</text>
+<text x="30" y="503" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Cloudflare speed</text>
+<text x="30" y="522" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Hetzner speed</text>
+<rect x="204" y="400" width="170" height="138" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="218" y="424" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">net_tests/</text>
+<text x="218" y="448" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">ping_results.csv</text>
+<text x="218" y="470" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">speed_results.csv</text>
+<text x="218" y="492" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">dns_results.csv</text>
+<text x="218" y="514" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">one raw log a run</text>
+<path d="M289 540L289 567.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289 572L284.5 563L293.5 563Z" fill="#59636e"/>
+<text x="281" y="560" font-size="13" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">pandas</text>
+<rect x="16" y="574" width="358" height="106" rx="12" fill="#ffffff" stroke="#0f6d80" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="32" y="599" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">plot_results.py</text>
+<text x="32" y="623" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">load_data()</text>
+<text x="32" y="644" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">calculate_location_scores()</text>
+<text x="32" y="665" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">create_ranking_chart()</text>
+<path d="M195 682L195 709.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 714L190.5 705L199.5 705Z" fill="#59636e"/>
+<text x="204" y="702" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">matplotlib</text>
+<rect x="16" y="716" width="358" height="60" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="195" y="741.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">net_tests/graphs/</text>
+<text x="195" y="760.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">a chart per spot, a comparison, a ranking</text>
+</svg>

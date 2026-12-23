@@ -1,24 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="t d">
-<title id="t">Router Placement Analyzer</title>
-<desc id="d">A floor plan with a router moving from spot to spot. Each spot gets a score out of 100: living room 56, Bedroom A by the outlet 65, Bedroom B 53, and Bedroom A by the window 85, the best, where the router stays.</desc>
-<style>@keyframes go{0%,12.4%{transform:translate(150px,400px)}20%,32.4%{transform:translate(366px,252px)}40%,52.4%{transform:translate(545px,212px)}60%,72.4%{transform:translate(470px,414px)}80%,100%{transform:translate(545px,212px)}}@keyframes show{from{opacity:0}to{opacity:1}}.r{animation:go 9s cubic-bezier(.2,.7,.2,1) .5s backwards}.n{animation:show .6s ease-out backwards}.n1{animation-delay:1s}.n2{animation-delay:2.8s}.n4{animation-delay:6.4s}.n5{animation-delay:8.2s}@media (prefers-reduced-motion:reduce){.r,.n{animation:none}}</style>
-<rect x="1" y="1" width="638" height="518" rx="18" fill="#12191c" stroke="#2b383d" stroke-width="1.5"/>
-<g transform="translate(28 30) scale(0.14844)"><defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2ba7bd"/><stop offset="1" stop-color="#167c92"/></linearGradient></defs><rect width="512" height="512" rx="115" fill="url(#tile)"/><g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><path d="M236 110H110v292h292V276"/><path d="M232 402v-96"/><path d="M288 224a74 74 0 0 1 0-104M392 224a74 74 0 0 0 0-104"/></g><circle cx="340" cy="172" r="27" fill="#fff"/></g>
-<text x="124" y="64" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e8eff1" text-anchor="start" letter-spacing="-0.64">Router Placement Analyzer</text>
-<text x="124" y="97" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#9fb0b6" text-anchor="start">Test each spot. Keep the best one.</text>
-<path d="M500 146H34V488H606V146H590" fill="none" stroke="#60757d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M506 146h78" stroke="#4cc4d9" stroke-width="4"/>
-<path d="M300 146v138M300 356v132M300 330H424M496 330h110" fill="none" stroke="#60757d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="56" y="186" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#9fb0b6" text-anchor="start">Living room</text>
-<text x="322" y="186" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#9fb0b6" text-anchor="start">Bedroom A</text>
-<text x="322" y="370" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#9fb0b6" text-anchor="start">Bedroom B</text>
-<text x="545" y="134" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#4cc4d9" text-anchor="middle">window</text>
-<circle cx="150" cy="400" r="9" fill="none" stroke="#9fb0b6" stroke-width="3"/>
-<circle cx="366" cy="252" r="9" fill="none" stroke="#9fb0b6" stroke-width="3"/>
-<circle cx="470" cy="414" r="9" fill="none" stroke="#9fb0b6" stroke-width="3"/>
-<text x="150" y="456" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n1">56</text>
-<text x="366" y="306" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n2">65</text>
-<text x="470" y="468" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n4">53</text>
-<text x="545" y="286" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8eff1" text-anchor="middle" letter-spacing="-0.6" class="n n5">85</text>
-<g class="r" transform="translate(545 212)"><circle r="17" fill="#4cc4d9"/><circle r="5.5" fill="#12191c"/><g fill="none" stroke="#4cc4d9" stroke-width="3.5" stroke-linecap="round"><path d="M-19.6 -19.6a28 28 0 0 0 0 39.2M19.6 -19.6a28 28 0 0 1 0 39.2"/><path d="M-28.7 -28.7a41 41 0 0 0 0 57.4M28.7 -28.7a41 41 0 0 1 0 57.4"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Test each room. Keep the best one.</title>
+<desc id="d">A cutaway house with three rooms. Each fills up to its score out of 100: living room 56, Bedroom B 53, Bedroom A 85. Bedroom A was tested three times: 65 by the outlet, then 74 and 85 by the window, where the router stays.</desc>
+<style>@keyframes f-living{0%{transform:translateY(83.1px)}7%{transform:translateY(83.1px)}20%{transform:translateY(0.0px)}}.lv-living{animation:f-living 5.5s cubic-bezier(.22,1,.36,1) 0.3s both}@keyframes f-a{0%{transform:translateY(125.8px)}27%{transform:translateY(125.8px)}40%{transform:translateY(29.7px)}47%{transform:translateY(29.7px)}60%{transform:translateY(15.6px)}87%{transform:translateY(15.6px)}100%{transform:translateY(0.0px)}}.lv-a{animation:f-a 5.5s cubic-bezier(.22,1,.36,1) 0.3s both}@keyframes f-b{0%{transform:translateY(78.5px)}67%{transform:translateY(78.5px)}80%{transform:translateY(0.0px)}}.lv-b{animation:f-b 5.5s cubic-bezier(.22,1,.36,1) 0.3s both}@keyframes go{0%{transform:translate(-490.2px,79.5px)}20%{transform:translate(-490.2px,-3.6px)}27%{transform:translate(-205.1px,107.3px)}40%{transform:translate(-205.1px,11.2px)}47%{transform:translate(0.0px,29.7px)}60%{transform:translate(0.0px,15.6px)}67%{transform:translate(-208.3px,264.5px)}80%{transform:translate(-208.3px,186.0px)}87%{transform:translate(0.0px,15.6px)}100%{transform:translate(0.0px,0.0px)}}.r{animation:go 5.5s cubic-bezier(.22,1,.36,1) 0.3s both}@keyframes show{from{opacity:0}}.l{animation:show .6s cubic-bezier(.22,1,.36,1) both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.5"/></filter></defs>
+<rect width="1200" height="880" rx="28" fill="#161b22"/>
+<svg x="56" y="48" width="52" height="52" viewBox="0 0 512 512">
+<defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2ba7bd"/><stop offset="1" stop-color="#167c92"/></linearGradient></defs><rect width="512" height="512" rx="115" fill="url(#tile)"/><g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><path d="M236 110H110v292h292V276"/><path d="M232 402v-96"/><path d="M288 224a74 74 0 0 1 0-104M392 224a74 74 0 0 0 0-104"/></g><circle cx="340" cy="172" r="27" fill="#fff"/>
+</svg>
+<text x="124" y="83" font-size="26" font-weight="600" fill="#a3adb8" text-anchor="start" xml:space="preserve">4G router placement analyzer</text>
+<text x="54" y="178" font-size="66" font-weight="700" fill="#f0f6fc" text-anchor="start" letter-spacing="-1.58" xml:space="preserve">Test each room. Keep the best one.</text>
+<text x="56" y="224" font-size="26" font-weight="400" fill="#a3adb8" text-anchor="start" xml:space="preserve">Nine minutes a spot.</text>
+<text x="56" y="258" font-size="26" font-weight="400" fill="#a3adb8" text-anchor="start" xml:space="preserve">Each room fills up to its score.</text>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="16.65"/></filter>
+<path d="M600.0 467.3L997.3 696.7L696.1 870.6L298.8 641.2Z" fill="#000000" opacity="0.65" filter="url(#soft)"/>
+<path d="M1003.7 656.0L696.1 833.6L696.1 846.6L1003.7 669.0Z" fill="#232931"/>
+<path d="M292.4 600.5L696.1 833.6L696.1 846.6L292.4 613.5Z" fill="#272e36"/>
+<path d="M600.0 422.9L1003.7 656.0L696.1 833.6L292.4 600.5Z" fill="#2a313a"/>
+<path d="M600.0 434.0L311.6 600.5L311.6 408.1L600.0 241.6Z" fill="#262e36"/>
+<path d="M600.0 434.0L984.5 656.0L984.5 463.6L600.0 241.6Z" fill="#212830"/>
+<path d="M600.0 230.5L994.1 458.1L984.5 463.6L600.0 241.6L311.6 408.1L302.0 402.6Z" fill="#3f464e"/>
+<path d="M994.1 458.1L984.5 463.6L984.5 656.0L994.1 650.5Z" fill="#252b33"/>
+<path d="M302.0 402.6L311.6 408.1L311.6 600.5L302.0 595.0Z" fill="#282f37"/>
+<path d="M311.6 452.5L600.0 286.0L984.5 508.0" fill="none" stroke="#767e88" stroke-width="1.665" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.9 5.9"/>
+<path d="M805.1 417.0L867.6 453.1L867.6 410.9L805.1 374.8Z" fill="#275c69" stroke="#5fcfe2" stroke-width="1.85" stroke-linejoin="round"/>
+<path d="M872.4 455.8L934.8 491.9L934.8 449.7L872.4 413.6Z" fill="#275c69" stroke="#5fcfe2" stroke-width="1.85" stroke-linejoin="round"/>
+<clipPath id="c-living"><path d="M321.9 600.5L496.8 701.5L774.9 540.9L774.9 207.9L600.0 106.9L321.9 267.5Z" fill="#000"/></clipPath>
+<g clip-path="url(#c-living)"><g class="lv-living"><path d="M600.0 356.8L774.9 457.8L496.8 618.4L321.9 517.4Z" fill="#38737f"/><path d="M321.9 517.4L496.8 618.4L496.8 701.5L321.9 600.5Z" fill="#226371"/><path d="M774.9 457.8L496.8 618.4L496.8 701.5L774.9 540.9Z" fill="#1d535f"/></g></g>
+<clipPath id="c-a"><path d="M637.2 626.4L831.3 738.5L974.3 656.0L974.3 323.0L780.1 210.9L637.2 293.4Z" fill="#000"/></clipPath>
+<g clip-path="url(#c-a)"><g class="lv-a"><path d="M780.1 418.1L974.3 530.2L831.3 612.7L637.2 500.6Z" fill="#45b8cd"/><path d="M637.2 500.6L831.3 612.7L831.3 738.5L637.2 626.4Z" fill="#30b0c7"/><path d="M974.3 530.2L831.3 612.7L831.3 738.5L974.3 656.0Z" fill="#2894a7"/><path d="M974.3 560.0L831.3 642.5" stroke="#04262d" stroke-width="1.67" stroke-dasharray="5.9 4.8"/><path d="M974.3 545.8L831.3 628.4" stroke="#04262d" stroke-width="1.67" stroke-dasharray="5.9 4.8"/></g></g>
+<clipPath id="c-b"><path d="M502.0 704.5L696.1 816.6L826.2 741.5L826.2 408.5L632.0 296.4L502.0 371.5Z" fill="#000"/></clipPath>
+<g clip-path="url(#c-b)"><g class="lv-b"><path d="M632.0 550.8L826.2 663.0L696.1 738.1L502.0 626.0Z" fill="#38737f"/><path d="M502.0 626.0L696.1 738.1L696.1 816.6L502.0 704.5Z" fill="#226371"/><path d="M826.2 663.0L696.1 738.1L696.1 816.6L826.2 741.5Z" fill="#1d535f"/></g></g>
+<g class="l" style="animation-delay:1.15s">
+<text x="523.099" y="491.496" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-1.15" xml:space="preserve">56</text>
+<text x="523.099" y="515.646" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle" xml:space="preserve">Living room</text>
+</g>
+<g class="l" style="animation-delay:4.45s">
+<text x="660.88" y="649.639" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-1.15" xml:space="preserve">53</text>
+<text x="660.88" y="673.789" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle" xml:space="preserve">Bedroom B</text>
+</g>
+<g class="l" style="animation-delay:5.55s">
+<text x="773.027" y="519.119" font-size="48" font-weight="700" fill="#04262d" text-anchor="middle" letter-spacing="-1.15" xml:space="preserve">85</text>
+<text x="773.027" y="543.269" font-size="21" font-weight="600" fill="#04262d" text-anchor="middle" xml:space="preserve">Bedroom A</text>
+</g>
+<g class="r"><path d="M877.2 501.5L936.4 535.8L901.2 556.1L841.9 521.9Z" fill="#04262d" opacity=".28"/><path d="M891.6 491.4v-35.1" stroke="#6a8086" stroke-width="4.1" stroke-linecap="round"/><path d="M930.0 513.6v-35.1" stroke="#6a8086" stroke-width="4.1" stroke-linecap="round"/><path d="M854.7 518.2L902.8 545.9L902.8 534.8L854.7 507.1Z" fill="#cbd5db"/><path d="M934.8 527.4L902.8 545.9L902.8 534.8L934.8 516.3Z" fill="#abb9c0"/><path d="M886.8 488.6L934.8 516.3L902.8 534.8L854.7 507.1Z" fill="#e6edf3"/><circle cx="885.2" cy="530.2" r="2.6" fill="#30b0c7"/></g><g class="l" style="animation-delay:5.55s"><path d="M897.5 454.4a18.5 18.5 0 0 1 26.6 0" fill="none" stroke="#5fcfe2" stroke-width="3.7" stroke-linecap="round"/><path d="M885.5 456.0a35.1 35.1 0 0 1 50.6 0" fill="none" stroke="#5fcfe2" stroke-width="3.7" stroke-linecap="round"/></g>
+<g class="l" style="animation-delay:5.55s">
+<path d="M982.5 530.2L1004.5 497.2h8" fill="none" stroke="#a3adb8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1020.5" y="504.219" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start" xml:space="preserve">85</text>
+<text x="1056.5" y="504.219" font-size="20" font-weight="400" fill="#a3adb8" text-anchor="start" xml:space="preserve">again</text>
+</g>
+<g class="l" style="animation-delay:3.35s">
+<path d="M982.5 545.8L1004.5 537.2h8" fill="none" stroke="#a3adb8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1020.5" y="544.219" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start" xml:space="preserve">74</text>
+<text x="1056.5" y="544.219" font-size="20" font-weight="400" fill="#a3adb8" text-anchor="start" xml:space="preserve">by the window</text>
+</g>
+<g class="l" style="animation-delay:2.25s">
+<path d="M982.5 560.0L1004.5 577.2h8" fill="none" stroke="#a3adb8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1020.5" y="584.219" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start" xml:space="preserve">65</text>
+<text x="1056.5" y="584.219" font-size="20" font-weight="400" fill="#a3adb8" text-anchor="start" xml:space="preserve">by the outlet</text>
+</g>
+<text x="271.622" y="459.5" font-size="20" font-weight="400" fill="#a3adb8" text-anchor="end" xml:space="preserve">score of 100</text>
+<path d="M279.6 452.5H297.6" fill="none" stroke="#a3adb8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

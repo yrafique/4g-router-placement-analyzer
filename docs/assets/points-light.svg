@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 586" width="1200" height="586" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Where the points come from</title>
+<desc id="d">Bedroom A, window again: latency 20.1, loss 25.0, speed 21.3, jitter 13.3, dns 5.3, total 85.0. Bedroom A, window: latency 19.3, loss 23.2, speed 14.1, jitter 12.4, dns 5.5, total 74.4. Bedroom A, outlet: latency 17.6, loss 23.7, speed 9.1, jitter 9.7, dns 4.7, total 64.9. Living room: latency 11.4, loss 25.0, speed 13.7, jitter 0.0, dns 6.1, total 56.2. Bedroom B: latency 17.3, loss 24.2, speed 6.6, jitter 0.0, dns 5.0, total 53.0.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="1200" height="586" rx="28" fill="#f6f8fa"/>
+<rect x="36" y="36" width="1128" height="514" rx="20" fill="#ffffff" filter="url(#shadow)"/>
+<text x="70" y="90" font-size="28" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-0.67" xml:space="preserve">Where the points come from</text>
+<text x="70" y="122" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">each part of the score, and its maximum</text>
+<text x="346" y="170" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Latency</text>
+<text x="346" y="194" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">of 25</text>
+<text x="522" y="170" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Packet loss</text>
+<text x="522" y="194" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">of 25</text>
+<text x="698" y="170" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Speed</text>
+<text x="698" y="194" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">of 25</text>
+<text x="874" y="170" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Jitter</text>
+<text x="874" y="194" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">of 15</text>
+<text x="986" y="170" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">DNS</text>
+<text x="986" y="194" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">of 10</text>
+<text x="70" y="249" font-size="21" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Bedroom A, window again</text>
+<text x="346" y="238" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">20</text>
+<rect x="346" y="246" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="346" y="246" width="128.356" height="14" rx="7.0" fill="#30b0c7"/>
+<text x="522" y="238" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">25</text>
+<rect x="522" y="246" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="522" y="246" width="160" height="14" rx="7.0" fill="#30b0c7"/>
+<text x="698" y="238" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">21</text>
+<rect x="698" y="246" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="698" y="246" width="136.296" height="14" rx="7.0" fill="#30b0c7"/>
+<text x="874" y="238" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">13</text>
+<rect x="874" y="246" width="96" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="874" y="246" width="85.0253" height="14" rx="7.0" fill="#30b0c7"/>
+<text x="986" y="238" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">5</text>
+<rect x="986" y="246" width="64" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="986" y="246" width="34.24" height="14" rx="7.0" fill="#30b0c7"/>
+<text x="1130" y="258" font-size="34" font-weight="700" fill="#1f2328" text-anchor="end" letter-spacing="-0.82" xml:space="preserve">85</text>
+<text x="70" y="315" font-size="21" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Bedroom A, window</text>
+<text x="346" y="304" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">19</text>
+<rect x="346" y="312" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="346" y="312" width="123.262" height="14" rx="7.0" fill="#87d1df"/>
+<text x="522" y="304" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">23</text>
+<rect x="522" y="312" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="522" y="312" width="148.267" height="14" rx="7.0" fill="#87d1df"/>
+<text x="698" y="304" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">14</text>
+<rect x="698" y="312" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="698" y="312" width="90.528" height="14" rx="7.0" fill="#87d1df"/>
+<text x="874" y="304" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">12</text>
+<rect x="874" y="312" width="96" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="874" y="312" width="79.4291" height="14" rx="7.0" fill="#87d1df"/>
+<text x="986" y="304" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">5</text>
+<rect x="986" y="312" width="64" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="986" y="312" width="34.88" height="14" rx="7.0" fill="#87d1df"/>
+<text x="1130" y="324" font-size="34" font-weight="700" fill="#1f2328" text-anchor="end" letter-spacing="-0.82" xml:space="preserve">74</text>
+<text x="70" y="381" font-size="21" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Bedroom A, outlet</text>
+<text x="346" y="370" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">18</text>
+<rect x="346" y="378" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="346" y="378" width="112.843" height="14" rx="7.0" fill="#87d1df"/>
+<text x="522" y="370" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">24</text>
+<rect x="522" y="378" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="522" y="378" width="151.467" height="14" rx="7.0" fill="#87d1df"/>
+<text x="698" y="370" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">9</text>
+<rect x="698" y="378" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="698" y="378" width="58.504" height="14" rx="7.0" fill="#87d1df"/>
+<text x="874" y="370" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">10</text>
+<rect x="874" y="378" width="96" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="874" y="378" width="62.1222" height="14" rx="7.0" fill="#87d1df"/>
+<text x="986" y="370" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">5</text>
+<rect x="986" y="378" width="64" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="986" y="378" width="30.336" height="14" rx="7.0" fill="#87d1df"/>
+<text x="1130" y="390" font-size="34" font-weight="700" fill="#1f2328" text-anchor="end" letter-spacing="-0.82" xml:space="preserve">65</text>
+<text x="70" y="447" font-size="21" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Living room</text>
+<text x="346" y="436" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">11</text>
+<rect x="346" y="444" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="346" y="444" width="72.9755" height="14" rx="7.0" fill="#87d1df"/>
+<text x="522" y="436" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">25</text>
+<rect x="522" y="444" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="522" y="444" width="160" height="14" rx="7.0" fill="#87d1df"/>
+<text x="698" y="436" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">14</text>
+<rect x="698" y="444" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="698" y="444" width="87.544" height="14" rx="7.0" fill="#87d1df"/>
+<text x="874" y="436" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">0</text>
+<rect x="874" y="444" width="96" height="14" rx="7.0" fill="#e9edf1"/>
+<text x="986" y="436" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">6</text>
+<rect x="986" y="444" width="64" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="986" y="444" width="38.848" height="14" rx="7.0" fill="#87d1df"/>
+<text x="1130" y="456" font-size="34" font-weight="700" fill="#1f2328" text-anchor="end" letter-spacing="-0.82" xml:space="preserve">56</text>
+<text x="70" y="513" font-size="21" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">Bedroom B</text>
+<text x="346" y="502" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">17</text>
+<rect x="346" y="510" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="346" y="510" width="110.601" height="14" rx="7.0" fill="#87d1df"/>
+<text x="522" y="502" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">24</text>
+<rect x="522" y="510" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="522" y="510" width="154.667" height="14" rx="7.0" fill="#87d1df"/>
+<text x="698" y="502" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">7</text>
+<rect x="698" y="510" width="160" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="698" y="510" width="42.368" height="14" rx="7.0" fill="#87d1df"/>
+<text x="874" y="502" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">0</text>
+<rect x="874" y="510" width="96" height="14" rx="7.0" fill="#e9edf1"/>
+<text x="986" y="502" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">5</text>
+<rect x="986" y="510" width="64" height="14" rx="7.0" fill="#e9edf1"/>
+<rect x="986" y="510" width="31.872" height="14" rx="7.0" fill="#87d1df"/>
+<text x="1130" y="522" font-size="34" font-weight="700" fill="#1f2328" text-anchor="end" letter-spacing="-0.82" xml:space="preserve">53</text>
+</svg>

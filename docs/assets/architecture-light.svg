@@ -1,27 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 733" width="640" height="733" role="img" aria-labelledby="t d">
-<title id="t">How it works</title>
-<desc id="d">wifi_cell_stability_test.sh runs once per spot for about nine minutes: 900 pings, three downloads and three DNS lookups. It appends to three CSV files in net_tests and writes one raw log per run. plot_results.py turns them into one score out of 100, weighted latency 25, loss 25, speed 25, jitter 15 and DNS 10, and writes a chart per spot, a comparison and a ranking.</desc>
-<rect x="1" y="1" width="638" height="731" rx="18" fill="#f5f9fa" stroke="#cfdde1" stroke-width="1.5"/>
-<rect x="28" y="28" width="584" height="146" rx="16" fill="#f5f9fa" stroke="#cfdde1" stroke-width="1.5"/><text x="50" y="66" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="600" fill="#1d2426" text-anchor="start">wifi_cell_stability_test.sh</text><text x="50" y="100" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">run once per spot, about 9 minutes</text><text x="50" y="129" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">900 pings: normal, large and rapid</text><text x="50" y="158" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">3 downloads, 3 DNS lookups</text>
-<path d="M320 174V209M312 201l8 8 8-8" fill="none" stroke="#56646a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="28" y="214" width="584" height="117" rx="16" fill="#f5f9fa" stroke="#cfdde1" stroke-width="1.5"/><text x="50" y="252" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="600" fill="#1d2426" text-anchor="start">net_tests/</text><text x="50" y="286" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">3 CSV files, one row per test</text><text x="50" y="315" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">1 raw log per run</text>
-<path d="M320 331V366M312 358l8 8 8-8" fill="none" stroke="#56646a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="28" y="371" width="584" height="206" rx="16" fill="#d9edf1" stroke="#0f7489" stroke-width="1.5"/><text x="50" y="409" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="600" fill="#1d2426" text-anchor="start">plot_results.py</text><text x="50" y="443" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">one score out of 100, weighted:</text>
-<rect x="50" y="482" width="130" height="42" rx="9" fill="#0f7489"/>
-<text x="115" y="511" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">25</text>
-<text x="115" y="552" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="middle">latency</text>
-<rect x="185" y="482" width="130" height="42" rx="9" fill="#0f7489"/>
-<text x="250" y="511" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">25</text>
-<text x="250" y="552" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="middle">loss</text>
-<rect x="320" y="482" width="130" height="42" rx="9" fill="#0f7489"/>
-<text x="385" y="511" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">25</text>
-<text x="385" y="552" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="middle">speed</text>
-<rect x="455" y="482" width="76" height="42" rx="9" fill="#0f7489"/>
-<text x="493" y="511" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">15</text>
-<text x="493" y="552" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="middle">jitter</text>
-<rect x="536" y="482" width="49" height="42" rx="9" fill="#0f7489"/>
-<text x="560.5" y="511" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
-<text x="560.5" y="552" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="middle">DNS</text>
-<path d="M320 577V612M312 604l8 8 8-8" fill="none" stroke="#56646a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="28" y="617" width="584" height="88" rx="16" fill="#f5f9fa" stroke="#cfdde1" stroke-width="1.5"/><text x="50" y="655" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="600" fill="#1d2426" text-anchor="start">net_tests/graphs/</text><text x="50" y="689" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" fill="#56646a" text-anchor="start">a chart per spot, a comparison, a ranking</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Architecture</title>
+<desc id="d">wifi_cell_stability_test.sh sends pings, downloads and DNS lookups through the 4G router to public servers, and adds a row per test to CSV files in net_tests. plot_results.py reads them, scores each spot and writes charts.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="1200" height="700" rx="28" fill="#f6f8fa"/>
+<rect x="36" y="36" width="480" height="382" rx="24" fill="#e9edf1" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="62" y="78" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">wifi_cell_stability_test.sh</text>
+<text x="62" y="106" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">once per spot, about nine minutes</text>
+<rect x="724" y="36" width="116" height="382" rx="24" fill="#30b0c7" filter="url(#shadow)"/>
+<text x="782" y="196" font-size="34" font-weight="700" fill="#04262d" text-anchor="middle" letter-spacing="-0.82" xml:space="preserve">4G</text>
+<text x="782" y="226" font-size="24" font-weight="700" fill="#04262d" text-anchor="middle" xml:space="preserve">router</text>
+<text x="782" y="262" font-size="20" font-weight="400" fill="#04262d" text-anchor="middle" xml:space="preserve">the part</text>
+<text x="782" y="286" font-size="20" font-weight="400" fill="#04262d" text-anchor="middle" xml:space="preserve">you move</text>
+<rect x="62" y="124" width="428" height="78" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="84" y="171" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">ping</text>
+<text x="468" y="171" font-size="20" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">900 echoes, six runs</text>
+<path d="M492 163L714.8 163" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722 163L708.5 169.75L708.5 156.25Z" fill="#0f6d80"/>
+<text x="619" y="151" font-size="20" font-weight="600" fill="#1f2328" text-anchor="middle" xml:space="preserve">ICMP echo</text>
+<path d="M842 163L890.8 163" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M898 163L884.5 169.75L884.5 156.25Z" fill="#0f6d80"/>
+<rect x="900" y="124" width="264" height="78" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1032" y="157" font-size="19" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">1.1.1.1</text>
+<text x="1032" y="184" font-size="19" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">8.8.8.8</text>
+<rect x="62" y="218" width="428" height="78" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="84" y="265" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">curl</text>
+<text x="468" y="265" font-size="20" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">three timed downloads</text>
+<path d="M492 257L714.8 257" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722 257L708.5 263.75L708.5 250.25Z" fill="#0f6d80"/>
+<text x="619" y="245" font-size="20" font-weight="600" fill="#1f2328" text-anchor="middle" xml:space="preserve">HTTPS, TCP 443</text>
+<path d="M842 257L890.8 257" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M898 257L884.5 263.75L884.5 250.25Z" fill="#0f6d80"/>
+<rect x="900" y="218" width="264" height="78" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1032" y="251" font-size="19" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">speed.cloudflare.com</text>
+<text x="1032" y="278" font-size="19" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">speed.hetzner.de</text>
+<rect x="62" y="312" width="428" height="78" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="84" y="359" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">nslookup</text>
+<text x="468" y="359" font-size="20" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">three lookups</text>
+<path d="M492 351L714.8 351" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722 351L708.5 357.75L708.5 344.25Z" fill="#0f6d80"/>
+<text x="619" y="339" font-size="20" font-weight="600" fill="#1f2328" text-anchor="middle" xml:space="preserve">DNS, UDP 53</text>
+<path d="M842 351L890.8 351" fill="none" stroke="#0f6d80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M898 351L884.5 357.75L884.5 344.25Z" fill="#0f6d80"/>
+<rect x="900" y="312" width="264" height="78" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1032" y="345" font-size="19" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">1.1.1.1  8.8.8.8</text>
+<text x="1032" y="372" font-size="19" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">9.9.9.9</text>
+<text x="1032" y="78" font-size="23" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Public servers</text>
+<text x="1032" y="106" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">on the internet</text>
+<path d="M276 420L276 490.8" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M276 498L269.25 484.5L282.75 484.5Z" fill="#59636e"/>
+<text x="292" y="466" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">one CSV row per test</text>
+<rect x="36" y="500" width="480" height="164" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="62" y="540" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">net_tests/</text>
+<text x="62" y="576" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">ping_results.csv</text>
+<text x="62" y="606" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">speed_results.csv</text>
+<text x="62" y="636" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">dns_results.csv</text>
+<text x="490" y="576" font-size="20" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">one raw log</text>
+<text x="490" y="606" font-size="20" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">for each run</text>
+<path d="M518 582L604.8 582" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 582L598.5 588.75L598.5 575.25Z" fill="#59636e"/>
+<text x="565" y="568" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">pandas</text>
+<rect x="614" y="500" width="352" height="164" rx="16" fill="#ffffff" stroke="#0f6d80" stroke-width="2" filter="url(#shadow)"/>
+<text x="636" y="540" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">plot_results.py</text>
+<text x="636" y="576" font-size="19" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">load_data()</text>
+<text x="636" y="606" font-size="19" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">calculate_location_scores()</text>
+<text x="636" y="636" font-size="19" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">create_ranking_chart()</text>
+<path d="M968 582L996.8 582" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1004 582L990.5 588.75L990.5 575.25Z" fill="#59636e"/>
+<rect x="1006" y="500" width="158" height="164" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="1085" y="547.6" font-size="22" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">graphs/</text>
+<text x="1085" y="575.6" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">PNG charts</text>
+<text x="1085" y="603.6" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">drawn with</text>
+<text x="1085" y="631.6" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">matplotlib</text>
 </svg>

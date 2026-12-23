@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 810" width="390" height="810" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">One room&#x27;s test</title>
+<desc id="d">The script asks for a name and checks the connection, then runs 12 probes. A failed probe is saved as NA and the test goes on. Then move the router and start again, or run plot_results.py.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.5"/></filter></defs>
+<rect width="390" height="810" rx="18" fill="#161b22"/>
+<path d="M191 77L191 92.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 97L186.5 88L195.5 88Z" fill="#a3adb8"/>
+<path d="M191 155L191 170.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 175L186.5 166L195.5 166Z" fill="#a3adb8"/>
+<path d="M191 233L191 248.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 253L186.5 244L195.5 244Z" fill="#a3adb8"/>
+<path d="M191 311L191 326.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 331L186.5 322L195.5 322Z" fill="#a3adb8"/>
+<path d="M191 389L191 404.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 409L186.5 400L195.5 400Z" fill="#a3adb8"/>
+<path d="M191 467L191 482.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 487L186.5 478L195.5 478Z" fill="#a3adb8"/>
+<path d="M191 545L191 560.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 565L186.5 556L195.5 556Z" fill="#a3adb8"/>
+<path d="M191 623L191 638.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 643L186.5 634L195.5 634Z" fill="#a3adb8"/>
+<path d="M191 701L191 716.2" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 721L186.5 712L195.5 712Z" fill="#a3adb8"/>
+<path d="M56 516L36 516Q22 516 22 502L22 296Q22 282 36 282L50.2 282" fill="none" stroke="#a3adb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 282L46 286.5L46 277.5Z" fill="#a3adb8"/>
+<path d="M326 360L336 360Q346 360 346 370L346 506.5Q346 516 336.5 516L331.8 516" fill="none" stroke="#ffa066" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M327 516L336 511.5L336 520.5Z" fill="#ffa066"/>
+<path d="M326 672L356 672Q370 672 370 658L370 62Q370 48 356 48L331.8 48" fill="none" stroke="#5fcfe2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M327 48L336 43.5L336 52.5Z" fill="#5fcfe2"/>
+<rect x="56" y="20" width="270" height="56" rx="12" fill="#212830" stroke="#3a424c" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="43.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">Name the spot</text>
+<text x="191" y="62.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">the script asks for it</text>
+<path d="M71.68 98H310.32L326 126L310.32 154H71.68L56 126Z" fill="#212830" stroke="#5fcfe2" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="121.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">Name empty?</text>
+<text x="191" y="140.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">yes: stop</text>
+<path d="M71.68 176H310.32L326 204L310.32 232H71.68L56 204Z" fill="#212830" stroke="#5fcfe2" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="199.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">1.1.1.1 answers?</text>
+<text x="191" y="218.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">no: explain, then stop</text>
+<rect x="56" y="254" width="270" height="56" rx="12" fill="#30b0c7" filter="url(#shadow)"/>
+<text x="191" y="277.84" font-size="14.3" font-weight="700" fill="#04262d" text-anchor="middle" xml:space="preserve">Run the next probe</text>
+<text x="191" y="296.04" font-size="13" font-weight="400" fill="#04262d" text-anchor="middle" xml:space="preserve">6 pings, 3 downloads, 3 lookups</text>
+<path d="M71.68 332H310.32L326 360L310.32 388H71.68L56 360Z" fill="#212830" stroke="#5fcfe2" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="355.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">Got an answer?</text>
+<text x="191" y="374.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">no: save NA and go on</text>
+<rect x="56" y="410" width="270" height="56" rx="12" fill="#212830" stroke="#3a424c" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="433.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">Save the value</text>
+<text x="191" y="452.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">one row in a CSV file</text>
+<path d="M71.68 488H310.32L326 516L310.32 544H71.68L56 516Z" fill="#212830" stroke="#5fcfe2" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="511.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">All 12 done?</text>
+<text x="191" y="530.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">no: next probe</text>
+<rect x="56" y="566" width="270" height="56" rx="12" fill="#212830" stroke="#3a424c" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="589.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">Print the summary</text>
+<text x="191" y="608.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">for this spot</text>
+<path d="M71.68 644H310.32L326 672L310.32 700H71.68L56 672Z" fill="#212830" stroke="#5fcfe2" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="667.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">Another spot?</text>
+<text x="191" y="686.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">yes: move the router</text>
+<rect x="56" y="722" width="270" height="56" rx="12" fill="#212830" stroke="#3a424c" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="745.84" font-size="14.3" font-weight="700" fill="#f0f6fc" text-anchor="middle" xml:space="preserve">plot_results.py</text>
+<text x="191" y="764.04" font-size="13" font-weight="400" fill="#a3adb8" text-anchor="middle" xml:space="preserve">scores and charts</text>
+</svg>

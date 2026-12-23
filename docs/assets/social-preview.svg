@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Test each room. Keep the best one.</title>
+<desc id="d">A house whose rooms fill to their score.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="1200" height="600" rx="0" fill="#f6f8fa"/>
+<svg x="56" y="60" width="64" height="64" viewBox="0 0 512 512">
+<defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2ba7bd"/><stop offset="1" stop-color="#167c92"/></linearGradient></defs><rect width="512" height="512" rx="115" fill="url(#tile)"/><g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"><path d="M236 110H110v292h292V276"/><path d="M232 402v-96"/><path d="M288 224a74 74 0 0 1 0-104M392 224a74 74 0 0 0 0-104"/></g><circle cx="340" cy="172" r="27" fill="#fff"/>
+</svg>
+<text x="56" y="250" font-size="56" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-1.34" xml:space="preserve">Test each room.</text>
+<text x="56" y="318" font-size="56" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-1.34" xml:space="preserve">Keep the best one.</text>
+<text x="56" y="372" font-size="26" font-weight="600" fill="#59636e" text-anchor="start" xml:space="preserve">4G router placement analyzer</text>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="12.6"/></filter>
+<path d="M826.0 251.2L1126.7 424.8L898.7 556.4L598.1 382.8Z" fill="#000000" opacity="0.17" filter="url(#soft)"/>
+<path d="M1131.5 394.0L898.7 528.4L898.7 538.2L1131.5 403.8Z" fill="#c9cacc"/>
+<path d="M593.2 352.0L898.7 528.4L898.7 538.2L593.2 361.8Z" fill="#dee0e2"/>
+<path d="M826.0 217.6L1131.5 394.0L898.7 528.4L593.2 352.0Z" fill="#eff1f3"/>
+<path d="M826.0 226.0L607.8 352.0L607.8 206.4L826.0 80.4Z" fill="#f5f6f8"/>
+<path d="M826.0 226.0L1117.0 394.0L1117.0 248.4L826.0 80.4Z" fill="#ffffff"/>
+<path d="M826.0 72.0L1124.3 244.2L1117.0 248.4L826.0 80.4L607.8 206.4L600.5 202.2Z" fill="#e1e3e4"/>
+<path d="M1124.3 244.2L1117.0 248.4L1117.0 394.0L1124.3 389.8Z" fill="#d2d4d6"/>
+<path d="M600.5 202.2L607.8 206.4L607.8 352.0L600.5 347.8Z" fill="#e3e5e7"/>
+<path d="M607.8 240.0L826.0 114.0L1117.0 282.0" fill="none" stroke="#939aa1" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.5 4.5"/>
+<path d="M981.2 213.1L1028.5 240.4L1028.5 208.5L981.2 181.2Z" fill="#b0e1ea" stroke="#0f6d80" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M1032.1 242.5L1079.4 269.8L1079.4 237.9L1032.1 210.6Z" fill="#b0e1ea" stroke="#0f6d80" stroke-width="1.4" stroke-linejoin="round"/>
+<clipPath id="c-living"><path d="M615.5 352.0L747.9 428.4L958.4 306.9L958.4 54.9L826.0 -21.5L615.5 100.0Z" fill="#000"/></clipPath>
+<g clip-path="url(#c-living)"><g class="lv-living"><path d="M826.0 167.6L958.4 244.0L747.9 365.6L615.5 289.1Z" fill="#aedee8"/><path d="M615.5 289.1L747.9 365.6L747.9 428.4L615.5 352.0Z" fill="#97d5e2"/><path d="M958.4 244.0L747.9 365.6L747.9 428.4L958.4 306.9Z" fill="#7fb3be"/></g></g>
+<clipPath id="c-a"><path d="M854.1 371.6L1001.1 456.4L1109.2 394.0L1109.2 142.0L962.3 57.2L854.1 119.6Z" fill="#000"/></clipPath>
+<g clip-path="url(#c-a)"><g class="lv-a"><path d="M962.3 214.0L1109.2 298.8L1001.1 361.3L854.1 276.4Z" fill="#5ec1d3"/><path d="M854.1 276.4L1001.1 361.3L1001.1 456.4L854.1 371.6Z" fill="#30b0c7"/><path d="M1109.2 298.8L1001.1 361.3L1001.1 456.4L1109.2 394.0Z" fill="#2894a7"/></g></g>
+<clipPath id="c-b"><path d="M751.8 430.7L898.7 515.5L997.2 458.7L997.2 206.7L850.2 121.8L751.8 178.7Z" fill="#000"/></clipPath>
+<g clip-path="url(#c-b)"><g class="lv-b"><path d="M850.2 314.4L997.2 399.3L898.7 456.1L751.8 371.3Z" fill="#aedee8"/><path d="M751.8 371.3L898.7 456.1L898.7 515.5L751.8 430.7Z" fill="#97d5e2"/><path d="M997.2 399.3L898.7 456.1L898.7 515.5L997.2 458.7Z" fill="#7fb3be"/></g></g>
+<g class="l" style="animation-delay:1.15s">
+<text x="767.805" y="269.511" font-size="40" font-weight="700" fill="#04262d" text-anchor="middle" letter-spacing="-0.96" xml:space="preserve">56</text>
+<text x="767.805" y="292.511" font-size="20" font-weight="600" fill="#04262d" text-anchor="middle" xml:space="preserve">Living room</text>
+</g>
+<g class="l" style="animation-delay:4.45s">
+<text x="872.071" y="389.186" font-size="40" font-weight="700" fill="#04262d" text-anchor="middle" letter-spacing="-0.96" xml:space="preserve">53</text>
+<text x="872.071" y="412.186" font-size="20" font-weight="600" fill="#04262d" text-anchor="middle" xml:space="preserve">Bedroom B</text>
+</g>
+<g class="l" style="animation-delay:5.55s">
+<text x="956.939" y="290.414" font-size="40" font-weight="700" fill="#04262d" text-anchor="middle" letter-spacing="-0.96" xml:space="preserve">85</text>
+<text x="956.939" y="313.414" font-size="20" font-weight="600" fill="#04262d" text-anchor="middle" xml:space="preserve">Bedroom A</text>
+</g>
+<g class="r"><path d="M1035.7 277.1L1080.6 303.0L1053.9 318.4L1009.1 292.5Z" fill="#04262d" opacity=".28"/><path d="M1046.7 269.4v-26.6" stroke="#75888c" stroke-width="3.1" stroke-linecap="round"/><path d="M1075.8 286.2v-26.6" stroke="#75888c" stroke-width="3.1" stroke-linecap="round"/><path d="M1018.8 289.7L1055.1 310.7L1055.1 302.3L1018.8 281.3Z" fill="#e1e5e6"/><path d="M1079.4 296.7L1055.1 310.7L1055.1 302.3L1079.4 288.3Z" fill="#bec7c8"/><path d="M1043.0 267.3L1079.4 288.3L1055.1 302.3L1018.8 281.3Z" fill="#ffffff"/><circle cx="1041.8" cy="298.8" r="2.0" fill="#0f6d80"/></g><g class="l" style="animation-delay:5.55s"><path d="M1051.1 241.4a14.0 14.0 0 0 1 20.2 0" fill="none" stroke="#0f6d80" stroke-width="2.8" stroke-linecap="round"/><path d="M1042.1 242.7a26.6 26.6 0 0 1 38.3 0" fill="none" stroke="#0f6d80" stroke-width="2.8" stroke-linecap="round"/></g>
+</svg>

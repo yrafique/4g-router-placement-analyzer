@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 440" width="390" height="440" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">One room&#x27;s test in the terminal</title>
+<desc id="d">Output of wifi_cell_stability_test.sh, replayed from a recorded test.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="390" height="440" rx="18" fill="#f6f8fa"/>
+<rect x="14" y="14" width="362" height="404" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M14 46h362" fill="none" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="30.0" r="4.5" fill="#d0d7de"/>
+<circle cx="47" cy="30.0" r="4.5" fill="#d0d7de"/>
+<circle cx="62" cy="30.0" r="4.5" fill="#d0d7de"/>
+<text x="217" y="34" font-size="12.4" font-weight="600" fill="#59636e" text-anchor="middle" xml:space="preserve">replay of a recorded test</text>
+<text x="28" y="70.05" font-size="12.4" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">$ ./wifi_cell_stability_test.sh</text>
+<text x="28" y="88.55" font-size="12.4" font-weight="700" fill="#0f6d80" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">[  8%] [█░░░░░░░░░░░░░░░░░░░] Ping Test 1/6</text>
+<text x="28" y="107.05" font-size="12.4" font-weight="700" fill="#0f6d80" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">: Baseline to Cloudflare (1.1.1.1)</text>
+<text x="28" y="125.55" font-size="12.4" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">  Command: ping -c 100 1.1.1.1</text>
+<text x="28" y="144.05" font-size="12.4" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">  Result: Loss: 0.0%, Avg: 62.721ms, Jitter</text>
+<text x="28" y="162.55" font-size="12.4" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">: 6.548ms</text>
+<text x="28" y="199.55" font-size="12.4" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">⋯</text>
+<text x="28" y="236.55" font-size="12.4" font-weight="700" fill="#0f6d80" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">[ 75%] [███████████████░░░░░] Speed Test: H</text>
+<text x="28" y="255.05" font-size="12.4" font-weight="700" fill="#0f6d80" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">etzner_100MB</text>
+<text x="28" y="273.55" font-size="12.4" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">  Downloading from: Hetzner_100MB</text>
+<text x="28" y="292.05" font-size="12.4" font-weight="600" fill="#a8480f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">  Result: Download failed (connection error</text>
+<text x="28" y="310.55" font-size="12.4" font-weight="600" fill="#a8480f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">)</text>
+<text x="28" y="347.55" font-size="12.4" font-weight="700" fill="#0f6d80" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">[ 83%] [████████████████░░░░] DNS Resolutio</text>
+<text x="28" y="366.05" font-size="12.4" font-weight="700" fill="#0f6d80" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">n Tests</text>
+<text x="28" y="384.55" font-size="12.4" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">  Testing DNS: Cloudflare (1.1.1.1)</text>
+<text x="28" y="403.05" font-size="12.4" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">  Result: 151ms</text>
+</svg>
