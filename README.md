@@ -97,7 +97,7 @@ A failed probe is recorded, not hidden. In this test one download server did not
 
 ### The score
 
-Each part becomes a mark from 0 to 100, then the marks are averaged by weight. The formulas are in [`calculate_location_scores()`](plot_results.py#L90-L161).
+Each part becomes a mark from 0 to 100, then the marks are averaged by weight. The formulas are in [`calculate_location_scores()`](plot_results.py#L99-L170).
 
 | Part | Weight | Mark out of 100 |
 |---|---|---|
@@ -121,7 +121,7 @@ If every test of a kind failed, that part scores 0. If a kind of test has no row
 
 ### The six ping runs
 
-One ping run can look fine and miss the problem, so the script varies the target, the packet size and the pace ([`wifi_cell_stability_test.sh:373`](wifi_cell_stability_test.sh#L373-L389)).
+One ping run can look fine and miss the problem, so the script varies the target, the packet size and the pace ([`wifi_cell_stability_test.sh:385`](wifi_cell_stability_test.sh#L385-L401)).
 
 | Run | Target | Pings | Data, bytes | Gap |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ The test script needs no installation. Only the charts need the three Python pac
 
 <br>
 
-[`parse_ping_stats()`](wifi_cell_stability_test.sh#L111-L141) picks the numbers out of the last lines that macOS `ping` prints. Every value starts as `NA` and is only replaced if the line has the expected shape, so a dropped connection gives a gap in the data and not a wrong number:
+[`parse_ping_stats()`](wifi_cell_stability_test.sh#L123-L153) picks the numbers out of the last lines that macOS `ping` prints. Every value starts as `NA` and is only replaced if the line has the expected shape, so a dropped connection gives a gap in the data and not a wrong number:
 
 ```bash
 if [[ ! "$packet_loss" =~ ^[0-9.]+$ ]]; then
@@ -200,8 +200,8 @@ python3 plot_results.py             # charts and ranking in net_tests/graphs/
 
 There is no unit test suite. Three scripts check the parts that matter:
 
-- [`docs/check_scores.py`](docs/check_scores.py) fails every test of each kind in turn, and expects a 0 for that part. It also checks that the five included scores have not moved. The last run passed.
-- [`docs/replay.py`](docs/replay.py) runs the real test script against a recorded log and stops unless all 12 new CSV rows match the recorded ones. The last run passed.
+- [`docs/check_scores.py`](docs/check_scores.py) fails every test of each kind in turn, and expects a 0 for that part. It also checks that the five included scores have not moved, and that files with commas in a room name load correctly. The last run passed.
+- [`docs/replay.py`](docs/replay.py) runs the real test script against a recorded log and stops unless all 12 new CSV rows match the recorded ones, also for a room name with a comma and quotes in it. The last run passed.
 - [`docs/assets/build_assets.py`](docs/assets/build_assets.py) works out the five scores a second time and stops if any differs from what `plot_results.py` printed. The last run passed.
 
 ## Design decisions and limits

@@ -17,6 +17,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RUN, ROOM = "20251221_163150", "Bedroom A Window (Retest)"
+AWKWARD = 'Bedroom A, by the "big" window'      # a comma and quotes, which CSV has to escape
 
 STAND_IN = r'''#!{python}
 import json, pathlib, sys
@@ -49,8 +50,8 @@ def rows(folder, table):
         return [r for r in csv.DictReader(f)]
 
 
-def measure(folder):
-    """One room's test, replayed. Returns its output and checks its CSV rows against the recorded ones."""
+def measure(folder, room=ROOM):
+    """One room's test, replayed under a name. Returns its output and checks its CSV rows against the recorded ones."""
     tools = folder / "tools"
     tools.mkdir()
     shutil.copy(next((ROOT / "net_tests").glob(f"*__{RUN}.txt")), tools / "log.txt")
@@ -60,12 +61,15 @@ def measure(folder):
         (tools / name).write_text(STAND_IN.replace("{python}", sys.executable))
         (tools / name).chmod(0o755)
     shutil.copy(ROOT / "wifi_cell_stability_test.sh", folder)
-    out = subprocess.run(["bash", "wifi_cell_stability_test.sh"], input=ROOM + "\n", text=True, cwd=folder, check=True,
+    out = subprocess.run(["bash", "wifi_cell_stability_test.sh"], input=room + "\n", text=True, cwd=folder, check=True,
                          capture_output=True, env={**os.environ, "PATH": f"{tools}:{os.environ['PATH']}"}).stdout
     for table in ("ping_results.csv", "speed_results.csv", "dns_results.csv"):
-        old = [{**r, "timestamp": ""} for r in rows(ROOT, table) if r["location"] == ROOM]
+        old = [{**r, "timestamp": "", "location": room} for r in rows(ROOT, table) if r["location"] == ROOM]
         assert old == [{**r, "timestamp": ""} for r in rows(folder, table)], table
-    return plain(out)
+    lines = plain(out)
+    assert not any("\\033" in line for line in lines), "a colour code is printed as text"
+    assert [line for line in lines if line.startswith("[")][-1].startswith("[100%]"), "the progress bar stops early"
+    return lines
 
 
 def score(folder):
@@ -76,7 +80,7 @@ def score(folder):
 
 
 if __name__ == "__main__":
-    with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
+    with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b, tempfile.TemporaryDirectory() as c:
         result = {
             "measured_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
             "source": f"docs/replay.py: the real scripts, fed with net_tests/ (measured 2025-12-21); test replayed from run {RUN}",
@@ -84,5 +88,8 @@ if __name__ == "__main__":
             "wifi_cell_stability_test.sh": measure(pathlib.Path(a)),
             "plot_results.py": score(pathlib.Path(b)),
         }
+        def summary(lines):
+            return lines[[line.startswith("===") for line in lines].index(True) + 1:]
+        assert summary(measure(pathlib.Path(c), AWKWARD)) == summary(result["wifi_cell_stability_test.sh"]), "summary"
     (ROOT / "docs" / "terminal.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
-    print("replayed rows match the recorded ones")
+    print("replayed rows match the recorded ones, also for a room called", AWKWARD)

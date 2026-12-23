@@ -48,13 +48,25 @@ CYAN='\033[0;36m'
 NC='\033[0m' # No Color
 
 # Progress tracking
-TOTAL_TESTS=12
+TOTAL_TESTS=10  # 6 ping runs, 3 downloads, and 1 step for all DNS lookups
 CURRENT_TEST=0
 
 # Sanitize location string
 sanitize_location() {
     echo "$1" | tr '[:upper:]' '[:lower:]' | tr ' ' '_' | sed 's/[^a-z0-9_-]//g'
 }
+
+# Quote a CSV value if it holds a comma or a quote
+csv_field() {
+    if [[ "$1" == *[,\"]* ]]; then
+        printf '"%s"\n' "$(printf '%s' "$1" | sed 's/"/""/g')"
+    else
+        printf '%s\n' "$1"
+    fi
+}
+
+# The timestamp and location that start each CSV row; the location may be quoted
+ROW_START='^[^,]*,("([^"]|"")*"|[^,]*),'
 
 # Print progress bar
 print_progress() {
@@ -188,7 +200,7 @@ run_ping_test() {
     IFS='|' read -r packet_loss min_ms avg_ms max_ms stddev_ms <<< "$stats"
 
     # Append to CSV
-    echo "${timestamp},${location},${target},${test_type},${count},${interval},${payload},${packet_loss},${min_ms},${avg_ms},${max_ms},${stddev_ms}" >> "$PING_CSV"
+    echo "${timestamp},$(csv_field "$location"),${target},${test_type},${count},${interval},${payload},${packet_loss},${min_ms},${avg_ms},${max_ms},${stddev_ms}" >> "$PING_CSV"
 
     # Display result with color coding
     if [[ "$packet_loss" != "NA" && "$avg_ms" != "NA" ]]; then
@@ -270,7 +282,7 @@ run_speed_test() {
     echo "" >> "$results_file"
 
     # Append to CSV
-    echo "${timestamp},${location},${server_name},${bytes},${duration},${speed_mbps}" >> "$SPEED_CSV"
+    echo "${timestamp},$(csv_field "$location"),${server_name},${bytes},${duration},${speed_mbps}" >> "$SPEED_CSV"
 }
 
 # Run DNS resolution test
@@ -312,7 +324,7 @@ run_dns_test() {
     echo "DNS test: $dns_name ($dns_server) -> ${query_time}ms (success: $success)" >> "$results_file"
 
     # Append to CSV
-    echo "${timestamp},${location},${dns_server},${dns_name},${query_time},${success}" >> "$DNS_CSV"
+    echo "${timestamp},$(csv_field "$location"),${dns_server},${dns_name},${query_time},${success}" >> "$DNS_CSV"
 }
 
 # Main script
@@ -436,33 +448,33 @@ main() {
     echo -e "${YELLOW}=== Results Summary for: ${location_input} ===${NC}"
     echo ""
     echo -e "${CYAN}Ping Tests:${NC}"
-    grep "^${timestamp}" "$PING_CSV" 2>/dev/null | while IFS=',' read -r ts loc tgt ttype cnt intv pay loss minv avg maxv std; do
+    grep "^${timestamp}" "$PING_CSV" 2>/dev/null | sed -E "s/${ROW_START}//" | while IFS=',' read -r tgt ttype cnt intv pay loss minv avg maxv std; do
         printf "  %-20s Loss: %5s%%  Avg: %8sms  Jitter: %sms\n" "$ttype" "$loss" "$avg" "$std"
     done
     echo ""
 
     echo -e "${CYAN}Speed Tests:${NC}"
-    grep "^${timestamp}" "$SPEED_CSV" 2>/dev/null | while IFS=',' read -r ts loc srv size dur spd; do
+    grep "^${timestamp}" "$SPEED_CSV" 2>/dev/null | sed -E "s/${ROW_START}//" | while IFS=',' read -r srv size dur spd; do
         printf "  %-20s %s Mbps\n" "$srv" "$spd"
     done
     echo ""
 
     echo -e "${CYAN}DNS Tests:${NC}"
-    grep "^${timestamp}" "$DNS_CSV" 2>/dev/null | while IFS=',' read -r ts loc srv name qtime succ; do
+    grep "^${timestamp}" "$DNS_CSV" 2>/dev/null | sed -E "s/${ROW_START}//" | while IFS=',' read -r srv name qtime succ; do
         printf "  %-12s %sms\n" "$name" "$qtime"
     done
     echo ""
 
     # Count total locations tested
     local location_count
-    location_count=$(cut -d',' -f2 "$PING_CSV" 2>/dev/null | tail -n +2 | sort -u | wc -l | tr -d ' ')
+    location_count=$(sed -E "s/${ROW_START}.*/\1/" "$PING_CSV" 2>/dev/null | tail -n +2 | sort -u | wc -l | tr -d ' ')
 
     echo -e "${BLUE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
     echo -e "Total locations tested so far: ${GREEN}${location_count}${NC}"
     echo ""
     echo -e "${YELLOW}Next steps:${NC}"
     echo "  1. Move router to next location and run this script again"
-    echo "  2. After testing all locations, run: ${CYAN}python3 plot_results.py${NC}"
+    echo -e "  2. After testing all locations, run: ${CYAN}python3 plot_results.py${NC}"
     echo ""
 }
 

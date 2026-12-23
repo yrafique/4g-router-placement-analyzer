@@ -16,6 +16,7 @@ Output:
     - net_tests/graphs/ranking.png - Final ranking chart
 """
 
+import csv
 import os
 import sys
 import pandas as pd
@@ -43,12 +44,20 @@ COLORS = {
 }
 
 
+def read_results(path):
+    """Read one CSV file. In rows from before names were quoted, extra commas belong to the location."""
+    with open(path, newline='', encoding='utf-8') as f:
+        header, *rows = filter(None, csv.reader(f))
+    extra = [max(0, len(row) - len(header)) for row in rows]
+    return pd.DataFrame([[row[0], ','.join(row[1:n + 2]), *row[n + 2:]] for row, n in zip(rows, extra)], columns=header)
+
+
 def load_data():
     """Load all CSV files and return dataframes."""
     data = {}
 
     if os.path.exists(PING_CSV):
-        data['ping'] = pd.read_csv(PING_CSV)
+        data['ping'] = read_results(PING_CSV)
         # Convert numeric columns
         for col in ['packet_loss_pct', 'min_ms', 'avg_ms', 'max_ms', 'stddev_ms']:
             data['ping'][col] = pd.to_numeric(data['ping'][col], errors='coerce')
@@ -57,14 +66,14 @@ def load_data():
         data['ping'] = None
 
     if os.path.exists(SPEED_CSV):
-        data['speed'] = pd.read_csv(SPEED_CSV)
+        data['speed'] = read_results(SPEED_CSV)
         data['speed']['speed_mbps'] = pd.to_numeric(data['speed']['speed_mbps'], errors='coerce')
     else:
         print(f"Warning: {SPEED_CSV} not found")
         data['speed'] = None
 
     if os.path.exists(DNS_CSV):
-        data['dns'] = pd.read_csv(DNS_CSV)
+        data['dns'] = read_results(DNS_CSV)
         data['dns']['query_time_ms'] = pd.to_numeric(data['dns']['query_time_ms'], errors='coerce')
     else:
         print(f"Warning: {DNS_CSV} not found")
@@ -314,9 +323,7 @@ def create_comparison_chart(data, locations, scores, output_path):
 
         bars = ax2.bar(x, losses, color=colors, alpha=0.8, edgecolor='black', linewidth=0.5)
 
-        for bar, loss in zip(bars, losses):
-            ax2.text(bar.get_x() + bar.get_width()/2, bar.get_height() + 0.1,
-                    f'{loss:.2f}%', ha='center', va='bottom', fontsize=9, fontweight='bold')
+        ax2.bar_label(bars, fmt='%.2f%%', padding=3, fontsize=9, fontweight='bold')
 
         ax2.set_xticks(x)
         ax2.set_xticklabels(locations, rotation=30, ha='right', fontsize=9)

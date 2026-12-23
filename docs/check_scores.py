@@ -5,6 +5,7 @@ Run from the repo root (needs requirements.txt):  python3 docs/check_scores.py
 import os
 import pathlib
 import sys
+import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
@@ -34,6 +35,19 @@ for part, (table, column) in PARTS.items():
     failed = score(fail)[SPOT]
     assert failed[part] == 0 and failed["overall"] < included[SPOT] + 0.05, (part, failed)
     print(f"every {part} value NA: that part scores 0, total {failed['overall']:.1f}")
+
+with tempfile.TemporaryDirectory() as tmp:
+    pr.SPEED_CSV = os.path.join(tmp, "speed.csv")
+    pathlib.Path(pr.SPEED_CSV).write_text(
+        "timestamp,location,server,file_size_bytes,download_time_sec,speed_mbps\n"
+        "1,Kitchen, left, top,Old,1,2,30\n"            # written before names were quoted
+        '2,"Hall, ""big"" side",New,1,2,40\n'
+        "3,Attic,Plain,1,2,NA\n")
+    speed = pr.load_data()["speed"]
+    assert speed["location"].tolist() == ["Kitchen, left, top", 'Hall, "big" side', "Attic"], speed
+    assert speed["speed_mbps"].tolist()[:2] == [30, 40] and speed["speed_mbps"].isna()[2], speed
+    pr.SPEED_CSV = os.path.join(pr.OUTPUT_DIR, "speed_results.csv")
+print("commas and quotes in a location name: read correctly, quoted or not")
 
 def no_rows(data):
     data["speed"] = data["speed"][data["speed"]["location"] != SPOT]
