@@ -97,7 +97,7 @@ A failed probe is recorded, not hidden. In this test one download server did not
 
 ### The score
 
-Each part becomes a mark from 0 to 100, then the marks are averaged by weight. The formulas are in [`calculate_location_scores()`](plot_results.py#L90-L160).
+Each part becomes a mark from 0 to 100, then the marks are averaged by weight. The formulas are in [`calculate_location_scores()`](plot_results.py#L90-L161).
 
 | Part | Weight | Mark out of 100 |
 |---|---|---|
@@ -117,7 +117,7 @@ weights = {
 }
 ```
 
-If a kind of test has no rows at all, its weight is left out and the others are scaled up. Jitter is the standard deviation that `ping` reports.
+If every test of a kind failed, that part scores 0. If a kind of test has no rows at all, its weight is left out and the others are scaled up. Jitter is the standard deviation that `ping` reports.
 
 ### The six ping runs
 
@@ -198,8 +198,9 @@ python3 plot_results.py             # charts and ranking in net_tests/graphs/
 
 ### Checks
 
-There is no unit test suite. Two scripts check the parts that matter:
+There is no unit test suite. Three scripts check the parts that matter:
 
+- [`docs/check_scores.py`](docs/check_scores.py) fails every test of each kind in turn, and expects a 0 for that part. It also checks that the five included scores have not moved. The last run passed.
 - [`docs/replay.py`](docs/replay.py) runs the real test script against a recorded log and stops unless all 12 new CSV rows match the recorded ones. The last run passed.
 - [`docs/assets/build_assets.py`](docs/assets/build_assets.py) works out the five scores a second time and stops if any differs from what `plot_results.py` printed. The last run passed.
 
@@ -208,7 +209,6 @@ There is no unit test suite. Two scripts check the parts that matter:
 - **It scores calls, not downloads.** Latency, loss and jitter make up 65% of the score, because they decide whether a call works.
 - **Small differences mean nothing.** The same window scored 74 and then 85 about half an hour later. Treat a gap of about ten points as a tie, and test the best spots twice.
 - **Speed comes from two downloads.** The script also tries a third, 100 MB file, but that server failed in every included run. Failed downloads are left out of the average.
-- **If every download at a spot fails, ignore its score.** The speed part then gets full marks by mistake. Look for `NA` on all the speed lines in the summary.
 - **DNS times are high for everyone.** They include starting the lookup tool, so use them to compare spots, not to judge a DNS server.
 - **macOS only.** The script reads the output of the macOS `ping`. Its raw logs contain your Mac's hostname, so remove that line before you share one.
 
@@ -219,6 +219,7 @@ wifi_cell_stability_test.sh     measures one spot
 plot_results.py                 scores every spot and draws the charts
 download_variability_test.py    two-minute speed test
 net_tests/                      measurements: CSV files, raw logs, graphs/
+docs/check_scores.py            checks how failed tests are scored
 docs/replay.py                  replays a recorded test; output in docs/terminal.json
 docs/assets/                    README images and the scripts that draw them
 ```

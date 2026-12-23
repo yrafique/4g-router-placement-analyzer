@@ -120,7 +120,8 @@ def calculate_location_scores(data, locations):
             if not loc_speed.empty:
                 avg_speed = loc_speed['speed_mbps'].mean()
                 # Score based on speed (assume 100 Mbps is excellent)
-                speed_score = min(100, avg_speed)
+                # min(100, NaN) is 100, so a spot where every download failed needs its own 0
+                speed_score = 0 if pd.isna(avg_speed) else min(100, avg_speed)
                 score_components['speed'] = speed_score
                 score_components['avg_speed_mbps'] = avg_speed
 
@@ -299,7 +300,7 @@ def create_comparison_chart(data, locations, scores, output_path):
         ax1.grid(axis='y', alpha=0.3)
 
         # Highlight best
-        best_idx = np.argmin(latencies)
+        best_idx = np.argmin(np.nan_to_num(latencies, nan=np.inf))
         bars[best_idx].set_edgecolor('gold')
         bars[best_idx].set_linewidth(3)
 
@@ -324,7 +325,7 @@ def create_comparison_chart(data, locations, scores, output_path):
         ax2.grid(axis='y', alpha=0.3)
 
         # Highlight best
-        best_idx = np.argmin(losses)
+        best_idx = np.argmin(np.nan_to_num(losses, nan=np.inf))
         bars[best_idx].set_edgecolor('gold')
         bars[best_idx].set_linewidth(3)
 
@@ -351,7 +352,7 @@ def create_comparison_chart(data, locations, scores, output_path):
 
         # Highlight best
         if speeds:
-            best_idx = np.argmax(speeds)
+            best_idx = np.argmax(np.nan_to_num(speeds))
             bars[best_idx].set_edgecolor('gold')
             bars[best_idx].set_linewidth(3)
 
@@ -378,7 +379,7 @@ def create_comparison_chart(data, locations, scores, output_path):
 
         # Highlight best
         if jitters:
-            best_idx = np.argmin(jitters)
+            best_idx = np.argmin(np.nan_to_num(jitters, nan=np.inf))
             bars[best_idx].set_edgecolor('gold')
             bars[best_idx].set_linewidth(3)
 
@@ -414,17 +415,12 @@ def create_ranking_chart(locations, scores, output_path):
                 f'{score:.1f}', ha='left', va='center', fontsize=11, fontweight='bold')
 
     ax1.set_yticks(y)
-    ax1.set_yticklabels(sorted_locs, fontsize=11)
+    ax1.set_yticklabels([f'#{i+1}  {loc}' for i, loc in enumerate(sorted_locs)], fontsize=11)
     ax1.set_xlabel('Overall Score (0-100)')
     ax1.set_title('Overall Network Quality Score', fontsize=14, fontweight='bold')
     ax1.set_xlim(0, 110)
     ax1.grid(axis='x', alpha=0.3)
     ax1.invert_yaxis()
-
-    # Add rank numbers
-    for i, loc in enumerate(sorted_locs):
-        rank_color = 'gold' if i == 0 else 'silver' if i == 1 else '#CD7F32' if i == 2 else 'gray'
-        ax1.text(-5, i, f'#{i+1}', ha='right', va='center', fontsize=12, fontweight='bold', color=rank_color)
 
     # 2. Detailed Metrics Table (right)
     ax2 = axes[1]
@@ -437,7 +433,7 @@ def create_ranking_chart(locations, scores, output_path):
     for loc in sorted_locs:
         s = scores[loc]
         row = [
-            loc[:20] + '...' if len(loc) > 20 else loc,
+            loc[:23] + '...' if len(loc) > 26 else loc,
             f"{s.get('avg_latency_ms', 0):.1f}",
             f"{s.get('avg_loss_pct', 0):.2f}",
             f"{s.get('avg_speed_mbps', 0):.1f}",
@@ -451,12 +447,13 @@ def create_ranking_chart(locations, scores, output_path):
         colLabels=headers,
         loc='center',
         cellLoc='center',
+        colWidths=[0.35] + [0.13] * 5,
         colColours=[COLORS['primary']] * len(headers)
     )
 
     table.auto_set_font_size(False)
     table.set_fontsize(10)
-    table.scale(1.2, 2)
+    table.scale(1, 2.6)
 
     # Style header
     for i in range(len(headers)):
@@ -473,7 +470,7 @@ def create_ranking_chart(locations, scores, output_path):
         best_loc = sorted_locs[0]
         best_score = scores[best_loc].get('overall', 0)
 
-        recommendation = f"\n\n🏆 RECOMMENDED: {best_loc}\n"
+        recommendation = f"RECOMMENDED: {best_loc}\n"
         recommendation += f"Overall Score: {best_score:.1f}/100\n\n"
 
         if best_score >= 80:
@@ -489,7 +486,7 @@ def create_ranking_chart(locations, scores, output_path):
                  fontweight='bold', style='italic',
                  bbox=dict(boxstyle='round', facecolor='lightyellow', alpha=0.8))
 
-    plt.tight_layout(rect=[0, 0.1, 1, 0.95])
+    plt.tight_layout(rect=[0, 0.17, 1, 0.95])
     plt.savefig(output_path, dpi=150, bbox_inches='tight', facecolor='white')
     plt.close()
     print(f"  Created: {output_path}")
